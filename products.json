@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "products": [
     {
       "id": "o_jablko",
@@ -1343,13 +1343,11 @@
       "carbs_100g": 11.7,
       "fiber_100g": 3.0,
       "sugars_100g": 9.0,
-      "ig": 58,
-      "ig_source": "measured",
+      "ig": 57,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
-      "source_doi": "10.1079/bjn19950063",
-      "source_year": 1995,
-      "iso_method": false,
       "portions": [
         {
           "unit_key": "gram",
@@ -1392,12 +1390,12 @@
       "carbs_100g": 11.7,
       "fiber_100g": 1.4,
       "sugars_100g": 9.9,
-      "ig": 66,
+      "ig": 65,
       "ig_source": "measured",
       "default_portion": 1,
       "barcode": null,
-      "source_doi": "10.1079/bjn19950063",
-      "source_year": 1995,
+      "source_doi": "10.4103/1119-3077.79270",
+      "source_year": 2011,
       "iso_method": false,
       "portions": [
         {
@@ -1488,13 +1486,11 @@
       "carbs_100g": 13.4,
       "fiber_100g": 1.6,
       "sugars_100g": 13.4,
-      "ig": 51,
-      "ig_source": "measured",
+      "ig": 48,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
-      "source_doi": "10.1079/bjn19950063",
-      "source_year": 1995,
-      "iso_method": false,
       "portions": [
         {
           "unit_key": "gram",
@@ -6991,11 +6987,13 @@
       "carbs_100g": 36.7,
       "fiber_100g": 6.0,
       "sugars_100g": 4.3,
-      "ig": 54,
-      "ig_source": "estimated",
-      "ig_basis": "composition",
+      "ig": 69,
+      "ig_source": "measured",
       "default_portion": 1,
       "barcode": null,
+      "source_doi": "10.3748/wjg.v12.i21.3430",
+      "source_year": 2006,
+      "iso_method": false,
       "synonyms": [
         "graham",
         "chleb razowy pszenny",
@@ -8225,11 +8223,13 @@
       "carbs_100g": 68.1,
       "fiber_100g": 0.8,
       "sugars_100g": 20.2,
-      "ig": 55,
-      "ig_source": "estimated",
-      "ig_basis": "composition",
+      "ig": 51,
+      "ig_source": "measured",
       "default_portion": 2,
       "barcode": null,
+      "source_doi": "10.1079/bjn2002786",
+      "source_year": 2003,
+      "iso_method": false,
       "synonyms": [
         "ciastka",
         "ciasteczka",
@@ -9419,6 +9419,729 @@
         "db": "USDA FDC",
         "id": "169640",
         "approx": true
+      }
+    },
+    {
+      "id": "p_kasztany",
+      "name": "Kasztany jadalne pieczone",
+      "name_en": "Roasted chestnuts",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 47.9,
+      "fiber_100g": 5.1,
+      "sugars_100g": 10.6,
+      "ig": 54,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1017/s0007114518003446",
+      "source_year": 2019,
+      "iso_method": true,
+      "synonyms": [
+        "kasztany",
+        "kasztan jadalny",
+        "maronki",
+        "chestnuts"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 245,
+        "protein": 3.2,
+        "fat": 2.2,
+        "sat_fat": 0.4,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170190",
+        "approx": true
+      }
+    },
+    {
+      "id": "k_ryzdmuchany",
+      "name": "Ryż dmuchany (preparowany)",
+      "name_en": "Puffed rice",
+      "category": "Płatki i musli",
+      "carbs_100g": 86.4,
+      "fiber_100g": 1.4,
+      "sugars_100g": 0,
+      "ig": 72,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1017/s0007114518003446",
+      "source_year": 2019,
+      "iso_method": true,
+      "synonyms": [
+        "ryż preparowany",
+        "ryż ekspandowany",
+        "dmuchany ryż",
+        "puffed rice"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "bowl",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 383,
+        "protein": 7,
+        "fat": 0.9,
+        "sat_fat": 0.3,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171651"
+      }
+    },
+    {
+      "id": "w_fasolamaslana",
+      "name": "Fasola maślana (limeńska), gotowana",
+      "name_en": "Boiled butter beans (lima)",
+      "category": "Strączkowe",
+      "carbs_100g": 13.9,
+      "fiber_100g": 7,
+      "sugars_100g": 2.9,
+      "ig": 26,
+      "ig_source": "measured",
+      "default_portion": 2,
+      "barcode": null,
+      "source_doi": "10.1079/bjn20051594",
+      "source_year": 2005,
+      "iso_method": false,
+      "synonyms": [
+        "fasola lima",
+        "fasola limeńska",
+        "butter beans",
+        "lima beans"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "serving_bowl",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 115,
+        "protein": 7.8,
+        "fat": 0.4,
+        "sat_fat": 0.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174253"
+      }
+    },
+    {
+      "id": "k_makaronjajeczny",
+      "name": "Makaron jajeczny (ugotowany)",
+      "name_en": "Egg pasta (cooked)",
+      "category": "Makarony",
+      "carbs_100g": 24,
+      "fiber_100g": 1.2,
+      "sugars_100g": 0.4,
+      "ig": 46,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1079/bjn20051594",
+      "source_year": 2005,
+      "iso_method": false,
+      "synonyms": [
+        "tagliatelle",
+        "makaron nitki",
+        "makaron do rosołu",
+        "egg noodles",
+        "egg pasta"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 180
+        }
+      ],
+      "nutrition": {
+        "kcal": 138,
+        "protein": 4.5,
+        "fat": 2.1,
+        "sat_fat": 0.4,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "168926"
+      }
+    },
+    {
+      "id": "o_brzoskwiniewsoku",
+      "name": "Brzoskwinie w soku własnym (z puszki)",
+      "name_en": "Canned peaches in juice",
+      "category": "Owoce",
+      "carbs_100g": 10.3,
+      "fiber_100g": 1.3,
+      "sugars_100g": 10.3,
+      "ig": 30,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1079/bjn19950063",
+      "source_year": 1995,
+      "iso_method": false,
+      "synonyms": [
+        "brzoskwinie z puszki bez cukru",
+        "brzoskwinia w soku",
+        "peaches in juice"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 120
+        }
+      ],
+      "nutrition": {
+        "kcal": 44,
+        "protein": 0.6,
+        "fat": 0,
+        "sat_fat": 0,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169930"
+      }
+    },
+    {
+      "id": "n_mlekoczekoladowe",
+      "name": "Mleko czekoladowe (kakao na mleku 1,5%)",
+      "name_en": "Chocolate milk (low-fat)",
+      "category": "Napoje",
+      "carbs_100g": 11.4,
+      "fiber_100g": 0.7,
+      "sugars_100g": 9.6,
+      "ig": 41,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/jn/133.10.3149",
+      "source_year": 2003,
+      "iso_method": false,
+      "synonyms": [
+        "kakao",
+        "mleko kakaowe",
+        "napój kakaowy",
+        "chocolate milk",
+        "cocoa drink"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        },
+        {
+          "unit_key": "mug",
+          "qty": 1,
+          "grams": 200
+        }
+      ],
+      "nutrition": {
+        "kcal": 76,
+        "protein": 3,
+        "fat": 1.9,
+        "sat_fat": 1.2,
+        "salt": 0.17
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170880"
+      }
+    },
+    {
+      "id": "s_bialaczekolada",
+      "name": "Czekolada biała",
+      "name_en": "White chocolate",
+      "category": "Słodycze",
+      "carbs_100g": 59,
+      "fiber_100g": 0.2,
+      "sugars_100g": 59,
+      "ig": 43,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/jn/133.10.3149",
+      "source_year": 2003,
+      "iso_method": false,
+      "synonyms": [
+        "biała czekolada",
+        "white chocolate"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "row",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 539,
+        "protein": 5.9,
+        "fat": 32.1,
+        "sat_fat": 19.4,
+        "salt": 0.23
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "167571"
+      }
+    },
+    {
+      "id": "s_budynwaniliowy",
+      "name": "Budyń waniliowy instant (na mleku)",
+      "name_en": "Instant vanilla pudding (made with milk)",
+      "category": "Słodycze",
+      "carbs_100g": 19.7,
+      "fiber_100g": 0,
+      "sugars_100g": 18,
+      "ig": 43,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/jn/133.10.3149",
+      "source_year": 2003,
+      "iso_method": false,
+      "synonyms": [
+        "budyń",
+        "deser waniliowy",
+        "vanilla pudding",
+        "custard"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "dessert_serving",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 114,
+        "protein": 2.7,
+        "fat": 2.9,
+        "sat_fat": 1.7,
+        "salt": 0.72
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "168785"
+      }
+    },
+    {
+      "id": "k_platkiryzowe",
+      "name": "Płatki ryżowe chrupiące (typu Rice Krispies), na sucho",
+      "name_en": "Crisped rice cereal (dry, no milk)",
+      "category": "Płatki i musli",
+      "carbs_100g": 85.5,
+      "fiber_100g": 0.7,
+      "sugars_100g": 12.1,
+      "ig": 84,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/jn/133.10.3149",
+      "source_year": 2003,
+      "iso_method": false,
+      "synonyms": [
+        "rice krispies",
+        "płatki ryżowe",
+        "ryżowe płatki śniadaniowe",
+        "crisped rice"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "bowl",
+          "qty": 1,
+          "grams": 30
+        }
+      ],
+      "nutrition": {
+        "kcal": 383,
+        "protein": 6.7,
+        "fat": 1.3,
+        "sat_fat": 0.4,
+        "salt": 1.36
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "173887"
+      }
+    },
+    {
+      "id": "o_liczi",
+      "name": "Liczi",
+      "name_en": "Lychee",
+      "category": "Owoce",
+      "carbs_100g": 15.2,
+      "fiber_100g": 1.3,
+      "sugars_100g": 15.2,
+      "ig": 48,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.3164/jcbn.11-11",
+      "source_year": 2011,
+      "iso_method": false,
+      "synonyms": [
+        "lichi",
+        "litchi",
+        "lychee"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "handful",
+          "qty": 1,
+          "grams": 80
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 66,
+        "protein": 0.8,
+        "fat": 0.4,
+        "sat_fat": 0.1,
+        "salt": 0
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169086"
+      }
+    },
+    {
+      "id": "n_mlekoskondensowane",
+      "name": "Mleko skondensowane słodzone",
+      "name_en": "Sweetened condensed milk",
+      "category": "Nabiał",
+      "carbs_100g": 54.4,
+      "fiber_100g": 0,
+      "sugars_100g": 54.4,
+      "ig": 61,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1038/sj.ejcn.1601265",
+      "source_year": 2001,
+      "iso_method": false,
+      "synonyms": [
+        "mleko zagęszczone słodzone",
+        "mleko w tubce",
+        "condensed milk"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 7
+        }
+      ],
+      "nutrition": {
+        "kcal": 321,
+        "protein": 7.9,
+        "fat": 8.7,
+        "sat_fat": 5.5,
+        "salt": 0.32
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171275"
+      }
+    },
+    {
+      "id": "k_ryzkleisty",
+      "name": "Ryż kleisty gotowany",
+      "name_en": "Boiled glutinous (sticky) rice",
+      "category": "Kasze i ryż",
+      "carbs_100g": 20.1,
+      "fiber_100g": 1,
+      "sugars_100g": 0.1,
+      "ig": 94,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1038/sj.ejcn.1601265",
+      "source_year": 2001,
+      "iso_method": false,
+      "synonyms": [
+        "ryż kleisty",
+        "ryż tajski kleisty",
+        "sticky rice",
+        "glutinous rice"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 200
+        },
+        {
+          "unit_key": "tablespoon_cooked",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 97,
+        "protein": 2,
+        "fat": 0.2,
+        "sat_fat": 0,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169711"
+      }
+    },
+    {
+      "id": "w_fasolaczarneoczko",
+      "name": "Fasola czarne oczko, gotowana",
+      "name_en": "Boiled black-eyed peas",
+      "category": "Strączkowe",
+      "carbs_100g": 14.3,
+      "fiber_100g": 6.5,
+      "sugars_100g": 3.3,
+      "ig": 33,
+      "ig_source": "measured",
+      "default_portion": 2,
+      "barcode": null,
+      "source_doi": "10.1093/ajcn/34.3.362",
+      "source_year": 1981,
+      "iso_method": false,
+      "synonyms": [
+        "czarne oczko",
+        "wspięga",
+        "black-eyed peas",
+        "blackeye beans",
+        "cowpeas"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "serving_bowl",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 116,
+        "protein": 7.7,
+        "fat": 0.5,
+        "sat_fat": 0.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "173759"
+      }
+    },
+    {
+      "id": "b_zytniopszenny",
+      "name": "Chleb mieszany żytnio-pszenny (na zakwasie)",
+      "name_en": "Rye-wheat sourdough bread",
+      "category": "Pieczywo",
+      "carbs_100g": 42.5,
+      "fiber_100g": 5.8,
+      "sugars_100g": 3.9,
+      "ig": 62,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1038/ejcn.2016.9",
+      "source_year": 2016,
+      "iso_method": true,
+      "synonyms": [
+        "chleb mieszany",
+        "chleb pszenno-żytni",
+        "chleb żytnio-pszenny",
+        "chleb baltonowski",
+        "mixed rye bread"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "slice_bread",
+          "qty": 1,
+          "grams": 35
+        },
+        {
+          "unit_key": "slice_bread",
+          "qty": 2,
+          "grams": 70
+        }
+      ],
+      "nutrition": {
+        "kcal": 259,
+        "protein": 8.5,
+        "fat": 3.3,
+        "sat_fat": 0.6,
+        "salt": 1.51
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "172684",
+        "approx": true
+      }
+    },
+    {
+      "id": "b_tost",
+      "name": "Tost z białego chleba (opiekany)",
+      "name_en": "Toasted white bread",
+      "category": "Pieczywo",
+      "carbs_100g": 51.6,
+      "fiber_100g": 2.9,
+      "sugars_100g": 6.2,
+      "ig": 50,
+      "ig_source": "measured",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1038/sj.ejcn.1602380",
+      "source_year": 2006,
+      "iso_method": false,
+      "synonyms": [
+        "tost",
+        "grzanka",
+        "chleb opiekany",
+        "chleb tostowy opiekany",
+        "toast",
+        "toasted bread"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "slice_toast",
+          "qty": 1,
+          "grams": 23
+        },
+        {
+          "unit_key": "slice_toast",
+          "qty": 2,
+          "grams": 46
+        }
+      ],
+      "nutrition": {
+        "kcal": 290,
+        "protein": 9,
+        "fat": 4,
+        "sat_fat": 0.8,
+        "salt": 1.34
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174925"
       }
     },
     {
