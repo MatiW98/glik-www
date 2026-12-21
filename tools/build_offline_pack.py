@@ -46,20 +46,23 @@ SEARCH = "https://search.openfoodfacts.org/search"
 PACKS = {
     "pl": {
         "file": "offline-pack.json",
-        "query": 'countries_tags:"en:poland" AND lang:pl',
+        "query": 'countries:"en:poland" AND lang:pl',
     },
     "en": {
         "file": "offline-pack-en.json",
-        "query": ('lang:en AND countries_tags:("en:united-kingdom" OR '
+        "query": ('lang:en AND countries:("en:united-kingdom" OR '
                   '"en:ireland" OR "en:united-states" OR "en:canada" OR '
                   '"en:australia" OR "en:new-zealand")'),
     },
 }
-# What the app reads from a pack row (app/lib/logic/off_mapper.dart). The
+# What the app reads from a pack row (app/lib/logic/off_mapper.dart). Since the
+# end of November 2026 the search service calls the country list `countries`
+# (it rejects `countries_tags` with HTTP 400); trim() still writes it as
+# `countries_tags`, the name in OFF's product API and in the app. The
 # search service does not index serving sizes, so pack rows carry none; the
 # app then offers 100 g and the package.
 FIELDS = ("code,product_name,product_name_en,brands,nutriments,"
-          "nutriscore_grade,nova_group,quantity,countries_tags")
+          "nutriscore_grade,nova_group,quantity,countries")
 # The keys the app reads from `nutriments`. Everything else is dropped.
 NUTRIMENT_KEYS = (
     "carbohydrates_100g",
@@ -130,6 +133,11 @@ def is_number(value) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
 
+def brand_name(brand: str) -> str:
+    """The brand without the "xx:" (no language) prefix the service now adds."""
+    return brand.strip().removeprefix("xx:").strip()
+
+
 def trim(hit: dict) -> dict | None:
     """One pack row in the shape of OFF's product API, or None to skip it.
 
@@ -154,13 +162,15 @@ def trim(hit: dict) -> dict | None:
     # the app, has one comma-separated string.
     brands = hit.get("brands")
     if isinstance(brands, list):
-        brands = ", ".join(b.strip() for b in brands if isinstance(b, str) and b.strip())
-    if isinstance(brands, str) and brands.strip():
-        out["brands"] = brands.strip()
+        brands = ", ".join(n for n in (brand_name(b) for b in brands if isinstance(b, str)) if n)
+    if isinstance(brands, str) and brand_name(brands):
+        out["brands"] = brand_name(brands)
     out["nutriments"] = {k: nutr[k] for k in NUTRIMENT_KEYS if is_number(nutr.get(k))}
-    for key in ("nutriscore_grade", "nova_group", "quantity", "countries_tags"):
+    for key in ("nutriscore_grade", "nova_group", "quantity"):
         if hit.get(key) not in (None, "", []):
             out[key] = hit[key]
+    if hit.get("countries"):
+        out["countries_tags"] = hit["countries"]
     return out
 
 
