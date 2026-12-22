@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glik: indeks i ładunek glikemiczny</title>
 <link rel="canonical" href="https://getglik.com/pl/">
-<meta name="description" content="Glik sprawdza indeks i ładunek glikemiczny produktów dla wybranej porcji. Po polsku, offline, bez konta.">
+<meta name="description" content="Glik sprawdza indeks i ładunek glikemiczny produktów dla wybranej porcji. Po polsku i angielsku, offline, bez konta.">
 <style>
   :root{
     --bg:#f2f2f7; --card:#fff; --fg:#1c1c1e; --fg2:#5b5b60;
@@ -54,7 +54,7 @@
   <p class="card"><strong>Nowa strona Glika:</strong> <a href="https://getglik.com/pl/">getglik.com</a> (English: <a href="https://getglik.com/en/">getglik.com/en</a>).</p>
   <h1>Glik</h1>
   <p class="tag">Sprawdź indeks i ładunek glikemiczny produktu dla swojej
-  porcji. Po polsku, offline, bez konta.</p>
+  porcji. Po polsku i angielsku, offline, bez konta.</p>
 
   <div class="card">
     <div class="legend">
@@ -69,7 +69,10 @@
     <li>Pokazuje <strong>indeks glikemiczny (IG)</strong> produktu i
     <strong>ładunek glikemiczny (ŁG)</strong> przeliczony na wybraną porcję.</li>
     <li>Skanuje kody kreskowe produktów pakowanych.</li>
-    <li>Sumuje ładunek glikemiczny całego posiłku.</li>
+    <li>Sumuje ładunek glikemiczny całego posiłku i zapisuje go jako własne
+    danie: ze składnikami, liczbą porcji i wagą po ugotowaniu.</li>
+    <li>Przelicza wagę na sucho kasz, ryżu, makaronów i strączków na wagę po
+    ugotowaniu.</li>
     <li>Podpowiada zamienniki o niższym ładunku.</li>
     <li>Działa bez internetu. Możesz pobrać bazę produktów na zapas.</li>
     <li>Poziom pokazuje kolorem, kształtem i słowem naraz, więc czyta się go
@@ -78,14 +81,16 @@
 
   <h2>Skąd biorą się liczby</h2>
   <p>Wartości oznaczone jako <strong>Zmierzone</strong> pochodzą z
-  opublikowanych tablic indeksu glikemicznego, opartych na badaniach z udziałem
-  ludzi.</p>
+  badań z udziałem ludzi opublikowanych w literaturze naukowej. Karta produktu
+  podaje źródło każdej z nich: DOI albo numer PubMed.</p>
   <p>Produkty pakowane prawie nigdy nie mają zmierzonego IG. Dla nich liczymy
-  przybliżenie ze składu, oznaczone jako <strong>Szacowane</strong>: punktem
-  wyjścia jest wartość środkowa 58, rośnie ona wraz z udziałem cukrów prostych
-  w węglowodanach, a maleje wraz z zawartością błonnika. Takie przybliżenie nie
-  uwzględnia stopnia przetworzenia, tłuszczu, białka ani sposobu przygotowania,
-  więc rzeczywisty IG może się różnić. Aplikacja zawsze pokazuje, która wartość
+  przybliżenie ze składu, oznaczone jako <strong>Szacowane</strong>, według
+  równania Rytz i wsp. (Nutrients 2019,
+  <a href="https://doi.org/10.3390/nu11051172" rel="noopener">doi:10.3390/nu11051172</a>):
+  cukry liczymy z indeksu sacharozy (59), pozostałe węglowodany jak białe
+  pieczywo (70), a białko, tłuszcz i błonnik obniżają wynik, najwyżej o połowę.
+  Takie przybliżenie nie widzi struktury produktu, stopnia przetworzenia ani
+  sposobu przygotowania, więc rzeczywisty IG może się różnić. Aplikacja zawsze pokazuje, która wartość
   jest pomiarem, a która szacunkiem.</p>
   <p>Dane produktów pakowanych pochodzą z
   <a href="https://world.openfoodfacts.org" rel="noopener">Open Food Facts</a>
@@ -109,7 +114,7 @@
   produktu i przy wyszukiwaniu, oraz przycisk &bdquo;Edytuj&rdquo; przy
   produktach pakowanych.</p>
   <p>W innych sprawach napisz na
-  <a href="mailto:mateuszwyszogrodzki@o2.pl">mateuszwyszogrodzki@o2.pl</a>.
+  <a href="mailto:contact@getglik.com">contact@getglik.com</a>.
   Odpowiadam zwykle w ciągu kilku dni.</p>
 
   <footer>

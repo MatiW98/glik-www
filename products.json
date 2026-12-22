@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "products": [
     {
       "id": "o_jablko",
@@ -16,6 +16,13 @@
       "source_doi": "10.4163/kjn.2012.45.2.192",
       "source_year": 2012,
       "iso_method": false,
+      "synonyms": [
+        "jabłek",
+        "jabłuszko",
+        "jabłuszka",
+        "jabko",
+        "jabka"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -178,6 +185,11 @@
       "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
+      "synonyms": [
+        "gruszki konferencja",
+        "gruszek",
+        "gruszka konferencja"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -217,6 +229,14 @@
       "source_doi": "10.3164/jcbn.11-11",
       "source_year": 2011,
       "iso_method": false,
+      "synonyms": [
+        "winogrona ciemne",
+        "ciemny winogron",
+        "winogrona jasne",
+        "zielone winogrona",
+        "green grapes",
+        "red grapes"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -251,14 +271,23 @@
       "sugars_100g": 1,
       "ig": 77,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 4,
       "barcode": null,
       "source_doi": "10.1079/bjn20051571",
       "source_year": 2005,
       "iso_method": false,
       "synonyms": [
+        "ziemniaki",
+        "potato",
+        "potatoes",
         "kartofle",
-        "pyry"
+        "pyry",
+        "ziemniaki odgrzewane",
+        "odgrzewane ziemniaki",
+        "ziemniaczki",
+        "ziemniaczek",
+        "ziemniaki z wody",
+        "ziemniaki w mundurkach"
       ],
       "portions": [
         {
@@ -267,7 +296,7 @@
           "grams": 100
         },
         {
-          "unit_key": "piece",
+          "unit_key": "piece_large",
           "qty": 1,
           "grams": 180
         },
@@ -275,6 +304,16 @@
           "unit_key": "tablespoon",
           "qty": 1,
           "grams": 30
+        },
+        {
+          "unit_key": "piece_medium",
+          "qty": 1,
+          "grams": 70
+        },
+        {
+          "unit_key": "piece_medium",
+          "qty": 3,
+          "grams": 210
         }
       ],
       "nutrition": {
@@ -306,7 +345,9 @@
       "iso_method": false,
       "synonyms": [
         "słodki ziemniak",
-        "słodkie ziemniaki"
+        "słodkie ziemniaki",
+        "gotowane bataty",
+        "boiled sweet potato"
       ],
       "portions": [
         {
@@ -345,11 +386,20 @@
       "ig_basis": "composition",
       "default_portion": 0,
       "barcode": null,
+      "synonyms": [
+        "pieczona marchewka",
+        "marchwi"
+      ],
       "portions": [
         {
           "unit_key": "gram",
           "qty": 100,
           "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 50
         }
       ],
       "nutrition": {
@@ -422,11 +472,24 @@
       "source_doi": "10.1017/s0007114518003446",
       "source_year": 2019,
       "iso_method": true,
+      "synonyms": [
+        "dynia hokkaido",
+        "pieczona dynia",
+        "dynia piżmowa",
+        "dynia pieczona",
+        "dynia gotowana",
+        "dyni hokkaido"
+      ],
       "portions": [
         {
           "unit_key": "gram",
           "qty": 100,
           "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -456,6 +519,12 @@
       "source_doi": "10.1017/s0007114507772689",
       "source_year": 2007,
       "iso_method": false,
+      "synonyms": [
+        "chleb biały",
+        "biały chleb",
+        "chleb zwykły",
+        "bread"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -500,6 +569,14 @@
       "source_doi": "10.1038/ejcn.2016.9",
       "source_year": 2016,
       "iso_method": true,
+      "synonyms": [
+        "chleb razowy",
+        "chleb pełnoziarnisty",
+        "chleb ciemny",
+        "whole grain bread",
+        "wholegrain bread",
+        "dark bread"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -606,13 +683,20 @@
       "id": "k_ryzbialy",
       "name": "Ryż biały gotowany",
       "name_en": "Boiled white rice",
+      "synonyms": [
+        "ryż",
+        "rice",
+        "white rice",
+        "ryżu",
+        "steamed rice"
+      ],
       "category": "Kasze i ryż",
       "carbs_100g": 28,
       "fiber_100g": 0.4,
       "sugars_100g": 0.1,
       "ig": 70,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.1093/ajcn/nqab228",
       "source_year": 2021,
@@ -632,6 +716,11 @@
           "unit_key": "tablespoon_cooked",
           "qty": 1,
           "grams": 20
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -644,7 +733,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169757"
-      }
+      },
+      "cooked_per_dry": 2.81
     },
     {
       "id": "k_ryzbrazowy",
@@ -656,11 +746,15 @@
       "sugars_100g": 0.4,
       "ig": 65,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 2,
       "barcode": null,
       "source_doi": "10.5812/ijem.99793",
       "source_year": 2020,
       "iso_method": true,
+      "synonyms": [
+        "ryż pełnoziarnisty",
+        "ryż basmati brązowy"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -671,6 +765,11 @@
           "unit_key": "cup",
           "qty": 1,
           "grams": 195
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -683,7 +782,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169704"
-      }
+      },
+      "cooked_per_dry": 3.16
     },
     {
       "id": "k_gryczana",
@@ -695,11 +795,19 @@
       "sugars_100g": 0.9,
       "ig": 35,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.32394/rpzh.2020.0101",
       "source_year": 2020,
       "iso_method": false,
+      "synonyms": [
+        "kasza gryczana biała",
+        "kasza gryczana prażona",
+        "kasza gryczana niepalona",
+        "kasza gryczana palona",
+        "kaszy gryczanej białej",
+        "buckwheat"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -715,6 +823,11 @@
           "unit_key": "tablespoon_cooked",
           "qty": 1,
           "grams": 20
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -727,7 +840,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "170686"
-      }
+      },
+      "cooked_per_dry": 3.76
     },
     {
       "id": "k_jaglana",
@@ -739,11 +853,14 @@
       "sugars_100g": 0.1,
       "ig": 56,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 2,
       "barcode": null,
       "source_doi": "10.32394/rpzh.2020.0101",
       "source_year": 2020,
       "iso_method": false,
+      "synonyms": [
+        "millet"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -754,6 +871,11 @@
           "unit_key": "cup",
           "qty": 1,
           "grams": 175
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -766,7 +888,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168871"
-      }
+      },
+      "cooked_per_dry": 2.87
     },
     {
       "id": "k_owsiane",
@@ -783,6 +906,13 @@
       "source_doi": "10.1079/bjn20051594",
       "source_year": 2005,
       "iso_method": false,
+      "synonyms": [
+        "płatków owsianych",
+        "płatki owsiane górskie",
+        "płatki górskie",
+        "płatków owsianych górskich",
+        "płatki"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -793,6 +923,11 @@
           "unit_key": "serving",
           "qty": 1,
           "grams": 40
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
         }
       ],
       "nutrition": {
@@ -822,6 +957,11 @@
       "source_doi": "10.1079/bjn20051594",
       "source_year": 2005,
       "iso_method": false,
+      "synonyms": [
+        "mleko krowie",
+        "mleko 2 procent",
+        "low fat milk"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -866,6 +1006,11 @@
       "source_doi": "10.1079/bjn20051594",
       "source_year": 2005,
       "iso_method": false,
+      "synonyms": [
+        "yogurt",
+        "natural yogurt",
+        "plain yogurt"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1071,6 +1216,11 @@
           "unit_key": "tablespoon",
           "qty": 1,
           "grams": 20
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 7
         }
       ],
       "nutrition": {
@@ -1100,6 +1250,19 @@
       "source_doi": "10.1093/ajcn/34.3.362",
       "source_year": 1981,
       "iso_method": false,
+      "synonyms": [
+        "cukru",
+        "sacharoza",
+        "cukru białego",
+        "cukier trzcinowy",
+        "cukier brązowy",
+        "cukru trzcinowego",
+        "cane sugar",
+        "brown sugar",
+        "cukier puder",
+        "table sugar",
+        "powdered sugar"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1144,6 +1307,9 @@
       "source_doi": "10.1186/s41043-022-00284-z",
       "source_year": 2022,
       "iso_method": false,
+      "synonyms": [
+        "sok z pomarańczy"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1183,6 +1349,15 @@
       "source_doi": "10.1080/09637486.2019.1585418",
       "source_year": 2019,
       "iso_method": false,
+      "synonyms": [
+        "coca-cola",
+        "coca cola",
+        "cocacola",
+        "pepsi",
+        "kola",
+        "coke",
+        "regular cola"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1198,6 +1373,11 @@
           "unit_key": "can",
           "qty": 1,
           "grams": 330
+        },
+        {
+          "unit_key": "bottle_small",
+          "qty": 1,
+          "grams": 500
         }
       ],
       "nutrition": {
@@ -1225,6 +1405,9 @@
       "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
+      "synonyms": [
+        "sok z jabłek"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1262,6 +1445,12 @@
       "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
+      "synonyms": [
+        "mleko ryżowe",
+        "mleko roślinne",
+        "rice milk",
+        "plant milk"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1284,6 +1473,50 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "171942"
+      }
+    },
+    {
+      "id": "d_owsiany",
+      "name": "Napój owsiany",
+      "name_en": "Oat drink",
+      "category": "Napoje",
+      "carbs_100g": 7.8,
+      "fiber_100g": 0,
+      "sugars_100g": 5,
+      "ig": 81,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "mleko owsiane",
+        "mleko z owsa",
+        "mleko roślinne",
+        "oat milk",
+        "plant milk"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        }
+      ],
+      "nutrition": {
+        "kcal": 43,
+        "protein": 0.4,
+        "fat": 1.1,
+        "sat_fat": 0.2,
+        "salt": 0.07
+      },
+      "nutrition_source": {
+        "db": "ANSES-CIQUAL 2020",
+        "id": "18905"
       }
     },
     {
@@ -1444,6 +1677,9 @@
       "ig_basis": "composition",
       "default_portion": 1,
       "barcode": null,
+      "synonyms": [
+        "grejpfrut czerwony"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1589,6 +1825,11 @@
       "source_doi": "10.1093/ajcn/34.3.362",
       "source_year": 1981,
       "iso_method": false,
+      "synonyms": [
+        "zielony groszek",
+        "groszek",
+        "peas"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1638,6 +1879,13 @@
       "source_doi": "10.3748/wjg.v12.i21.3430",
       "source_year": 2006,
       "iso_method": false,
+      "synonyms": [
+        "corn",
+        "boiled corn",
+        "sweet corn",
+        "corn on the cob",
+        "kolba kukurydzy"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1685,6 +1933,15 @@
       "ig_basis": "composition",
       "default_portion": 2,
       "barcode": null,
+      "synonyms": [
+        "burak czerwony",
+        "pieczony burak",
+        "buraki czerwone",
+        "buraka czerwonego",
+        "buraczki",
+        "beet",
+        "beets"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1732,6 +1989,9 @@
       "ig_basis": "composition",
       "default_portion": 3,
       "barcode": null,
+      "synonyms": [
+        "fava beans"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1872,6 +2132,10 @@
       "source_doi": "10.1017/s000711450769179x",
       "source_year": 2007,
       "iso_method": false,
+      "synonyms": [
+        "pieczywo wasa żytnie",
+        "pieczywo wasa"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -1921,6 +2185,13 @@
       "source_doi": "10.1002/star.201100055",
       "source_year": 2011,
       "iso_method": false,
+      "synonyms": [
+        "bułka",
+        "bułki",
+        "bułeczka",
+        "bread roll",
+        "roll"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2019,6 +2290,10 @@
       "source_doi": "10.1038/sj.ejcn.1601551",
       "source_year": 2003,
       "iso_method": false,
+      "synonyms": [
+        "kasza jęczmienna wiejska",
+        "kasza jęczmienna po ugotowaniu"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2051,7 +2326,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "170285"
-      }
+      },
+      "cooked_per_dry": 2.55
     },
     {
       "id": "k_komosa",
@@ -2068,6 +2344,9 @@
       "source_doi": "10.14306/renhyd.28.1.2025",
       "source_year": 2024,
       "iso_method": true,
+      "synonyms": [
+        "komosy ryżowej"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2095,7 +2374,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168917"
-      }
+      },
+      "cooked_per_dry": 3.09
     },
     {
       "id": "k_ryz",
@@ -2144,7 +2424,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169757"
-      }
+      },
+      "cooked_per_dry": 2.87
     },
     {
       "id": "n_mleko2",
@@ -2210,6 +2491,10 @@
       "source_doi": "10.1371/journal.pone.0182762",
       "source_year": 2017,
       "iso_method": false,
+      "synonyms": [
+        "mleko roślinne",
+        "plant milk"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2259,6 +2544,9 @@
       "source_doi": "10.1038/s41387-018-0066-5",
       "source_year": 2018,
       "iso_method": true,
+      "synonyms": [
+        "daktyli suszonych"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2444,6 +2732,9 @@
       "ig_basis": "composition",
       "default_portion": 2,
       "barcode": null,
+      "synonyms": [
+        "nutella"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2538,6 +2829,15 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "kurczak",
+        "kurczaka",
+        "filet z kurczaka",
+        "pierś kurczaka",
+        "chicken",
+        "cooked chicken",
+        "kurczak gotowany"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2723,6 +3023,15 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "mięso mielone",
+        "mięso mielone wołowe",
+        "mielone wołowe",
+        "ground beef",
+        "mince",
+        "minced beef",
+        "beef mince"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2760,6 +3069,9 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "wieprzowina"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2835,6 +3147,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2872,6 +3188,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2909,6 +3229,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2946,6 +3270,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -2983,6 +3311,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3020,6 +3352,12 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish",
+        "tuńczyk w puszce",
+        "canned tuna"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3057,6 +3395,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ryba",
+        "fish"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3095,6 +3437,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "shrimp",
+        "shrimps"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3133,6 +3479,16 @@
       "default_portion": 0,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "jajka na miękko",
+        "jajko na twardo",
+        "jajek",
+        "jajko na miękko",
+        "jajka na twardo",
+        "eggs",
+        "jajeczko",
+        "hard boiled egg"
+      ],
       "portions": [
         {
           "unit_key": "piece",
@@ -3173,6 +3529,10 @@
       "source_doi": "10.1093/ajcn/74.1.96",
       "source_year": 2001,
       "iso_method": false,
+      "synonyms": [
+        "ser",
+        "cheese"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3289,6 +3649,17 @@
       "source_doi": "10.1093/ajcn/74.1.96",
       "source_year": 2001,
       "iso_method": false,
+      "synonyms": [
+        "ser biały",
+        "ser biały półtłusty",
+        "biały ser",
+        "twaróg tłusty",
+        "twaróg chudy",
+        "sera białego",
+        "ser biały tłusty",
+        "twarożek",
+        "white cheese"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3299,6 +3670,11 @@
           "unit_key": "serving",
           "qty": 1,
           "grams": 100
+        },
+        {
+          "unit_key": "piece_half",
+          "qty": 1,
+          "grams": 125
         }
       ],
       "nutrition": {
@@ -3325,9 +3701,12 @@
       "ig": 100,
       "ig_source": "estimated",
       "ig_basis": "glucose_upper_bound",
-      "default_portion": 1,
+      "default_portion": 2,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ser mozzarella"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3338,6 +3717,11 @@
           "unit_key": "serving",
           "qty": 1,
           "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 125
         }
       ],
       "nutrition": {
@@ -3368,6 +3752,9 @@
       "source_doi": "10.1093/ajcn/74.1.96",
       "source_year": 2001,
       "iso_method": false,
+      "synonyms": [
+        "serek mascarpone"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3668,6 +4055,9 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "pestek dyni"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3706,6 +4096,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "pestki słonecznika",
+        "słonecznik łuskany"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3820,6 +4214,14 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "ogórek zielony",
+        "ogórek",
+        "ogórki",
+        "ogórka",
+        "ogórków",
+        "ogórki świeże"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3858,6 +4260,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "pomidorki koktajlowe",
+        "cherry tomatoes"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3896,6 +4302,9 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "bell pepper"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3934,6 +4343,11 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "pieczona cukinia",
+        "cukinia gotowana",
+        "zucchini"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -3972,6 +4386,12 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "kalafior gotowany",
+        "gotowany kalafior",
+        "pieczony kalafior",
+        "kalafiora gotowanego"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -4086,6 +4506,10 @@
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
+      "synonyms": [
+        "smażone pieczarki",
+        "grzyby"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -4125,9 +4549,13 @@
       "source_doi": "10.1038/sj.ejcn.1601551",
       "source_year": 2003,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "kartofle",
-        "pyry"
+        "pyry",
+        "puree ziemniaczane",
+        "tłuczone ziemniaki",
+        "mashed potatoes"
       ],
       "portions": [
         {
@@ -4168,9 +4596,11 @@
       "source_doi": "10.1039/c3fo60395d",
       "source_year": 2014,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "kartofle",
-        "pyry"
+        "pyry",
+        "jacket potato"
       ],
       "portions": [
         {
@@ -4212,9 +4642,11 @@
       "source_year": 2008,
       "iso_method": false,
       "synonyms": [
-        "kartofle",
-        "pyry",
-        "frytki ziemniaczane"
+        "frytki ziemniaczane",
+        "mrożone frytki",
+        "frytki z piekarnika",
+        "frytek",
+        "frytki z airfryer"
       ],
       "portions": [
         {
@@ -4250,11 +4682,12 @@
       "sugars_100g": 1,
       "ig": 56,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.1016/j.jada.2005.01.003",
       "source_year": 2005,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "kartofle",
         "pyry"
@@ -4266,9 +4699,19 @@
           "grams": 100
         },
         {
-          "unit_key": "piece",
+          "unit_key": "piece_large",
           "qty": 1,
           "grams": 180
+        },
+        {
+          "unit_key": "piece_medium",
+          "qty": 1,
+          "grams": 70
+        },
+        {
+          "unit_key": "piece_medium",
+          "qty": 3,
+          "grams": 210
         }
       ],
       "nutrition": {
@@ -4298,6 +4741,18 @@
       "source_doi": "10.3390/nu13020451",
       "source_year": 2021,
       "iso_method": true,
+      "synonyms": [
+        "makaron",
+        "pasta",
+        "makaron durum",
+        "pszenica durum",
+        "makaron z pszenicy durum",
+        "makarony",
+        "makaronu",
+        "penne",
+        "świderki",
+        "boiled pasta"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -4320,7 +4775,8 @@
       "nutrition_source": {
         "db": "ANSES-CIQUAL 2020",
         "id": "9811"
-      }
+      },
+      "cooked_per_dry": 2.86
     },
     {
       "id": "k_makarondlugo",
@@ -4337,6 +4793,7 @@
       "source_doi": "10.1093/ajcn/51.3.421",
       "source_year": 1990,
       "iso_method": false,
+      "variant": true,
       "portions": [
         {
           "unit_key": "gram",
@@ -4359,7 +4816,8 @@
       "nutrition_source": {
         "db": "ANSES-CIQUAL 2020",
         "id": "9811"
-      }
+      },
+      "cooked_per_dry": 2.86
     },
     {
       "id": "k_ryzparboiledlagodny",
@@ -4371,11 +4829,14 @@
       "sugars_100g": 0.1,
       "ig": 54,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 2,
       "barcode": null,
       "source_doi": "10.1089/jmf.2022.0120",
       "source_year": 2023,
       "iso_method": true,
+      "synonyms": [
+        "ryż paraboliczny"
+      ],
       "portions": [
         {
           "unit_key": "gram",
@@ -4386,6 +4847,11 @@
           "unit_key": "cup",
           "qty": 1,
           "grams": 200
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -4398,7 +4864,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169759"
-      }
+      },
+      "cooked_per_dry": 3.04
     },
     {
       "id": "w_soczewica",
@@ -4447,7 +4914,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "172421"
-      }
+      },
+      "cooked_per_dry": 3.65
     },
     {
       "id": "k_ryzschlodzony",
@@ -4464,10 +4932,12 @@
       "source_doi": "10.3390/foods15091472",
       "source_year": 2026,
       "iso_method": true,
+      "variant": true,
       "synonyms": [
         "ryz schlodzony",
         "cooled rice",
-        "skrobia oporna ryz"
+        "skrobia oporna ryz",
+        "zimny ryż"
       ],
       "portions": [
         {
@@ -4511,7 +4981,8 @@
       "synonyms": [
         "cornflakes",
         "corn flakes",
-        "platki kukurydziane"
+        "platki kukurydziane",
+        "płatków kukurydzianych"
       ],
       "portions": [
         {
@@ -4555,7 +5026,9 @@
       "synonyms": [
         "kasza manna",
         "semolina",
-        "grys pszenny"
+        "grys pszenny",
+        "kaszka",
+        "kaszka manna"
       ],
       "portions": [
         {
@@ -4599,7 +5072,9 @@
       "synonyms": [
         "cieciorka",
         "ciecierzyca gotowana",
-        "chickpea"
+        "chickpea",
+        "garbanzo beans",
+        "garbanzo"
       ],
       "portions": [
         {
@@ -4628,7 +5103,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "173757"
-      }
+      },
+      "cooked_per_dry": 2.56
     },
     {
       "id": "w_fasolaczerwona",
@@ -4648,7 +5124,9 @@
       "synonyms": [
         "fasola kidney",
         "czerwona fasola",
-        "kidney beans"
+        "kidney beans",
+        "fasola czerwona z puszki",
+        "czerwona fasola z puszki"
       ],
       "portions": [
         {
@@ -4677,7 +5155,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "175194"
-      }
+      },
+      "cooked_per_dry": 2.99
     },
     {
       "id": "w_fasolabiala",
@@ -4697,7 +5176,8 @@
       "synonyms": [
         "biała fasola",
         "fasola cannellini",
-        "white beans"
+        "white beans",
+        "fasola jaś"
       ],
       "portions": [
         {
@@ -4726,7 +5206,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "175203"
-      }
+      },
+      "cooked_per_dry": 2.4
     },
     {
       "id": "w_groch",
@@ -4774,7 +5255,8 @@
         "db": "USDA FDC",
         "id": "172429",
         "approx": true
-      }
+      },
+      "cooked_per_dry": 3.08
     },
     {
       "id": "k_musli",
@@ -4937,7 +5419,11 @@
       "source_year": 2020,
       "iso_method": false,
       "synonyms": [
-        "couscous"
+        "couscous",
+        "kasza kuskus",
+        "kaszy kuskus",
+        "kus kus",
+        "cous cous"
       ],
       "portions": [
         {
@@ -4966,7 +5452,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169700"
-      }
+      },
+      "cooked_per_dry": 2.91
     },
     {
       "id": "k_bulgur",
@@ -4984,7 +5471,9 @@
       "source_year": 2020,
       "iso_method": false,
       "synonyms": [
-        "bulgur pszenny"
+        "bulgur pszenny",
+        "kasza bulgur",
+        "kaszy bulgur"
       ],
       "portions": [
         {
@@ -5013,7 +5502,8 @@
       "nutrition_source": {
         "db": "ANSES-CIQUAL 2020",
         "id": "9691"
-      }
+      },
+      "cooked_per_dry": 3.08
     },
     {
       "id": "k_orkiszziarno",
@@ -5062,7 +5552,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169746"
-      }
+      },
+      "cooked_per_dry": 2.73
     },
     {
       "id": "k_ryzjasminowy",
@@ -5110,7 +5601,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169757"
-      }
+      },
+      "cooked_per_dry": 2.79
     },
     {
       "id": "n_maslanka",
@@ -5322,7 +5814,11 @@
         "mąka typ 500",
         "maka typ 500",
         "wheat flour",
-        "flour"
+        "flour",
+        "mąka pszenna",
+        "mąki",
+        "white flour",
+        "all purpose flour"
       ],
       "portions": [
         {
@@ -5571,7 +6067,9 @@
         "lniane",
         "linseed",
         "flax",
-        "flaxseed"
+        "flaxseed",
+        "siemię lniane mielone",
+        "siemienia lnianego"
       ],
       "portions": [
         {
@@ -5665,7 +6163,9 @@
         "węgierki",
         "wegierki",
         "plum",
-        "plums"
+        "plums",
+        "śliwek",
+        "śliwek węgierek"
       ],
       "portions": [
         {
@@ -5682,6 +6182,11 @@
           "unit_key": "handful",
           "qty": 1,
           "grams": 130
+        },
+        {
+          "unit_key": "piece_small",
+          "qty": 1,
+          "grams": 20
         }
       ],
       "nutrition": {
@@ -5714,7 +6219,8 @@
         "wiśnia",
         "wisnia",
         "sour cherries",
-        "tart cherries"
+        "tart cherries",
+        "wiśnie mrożone"
       ],
       "portions": [
         {
@@ -5814,7 +6320,8 @@
         "jagody",
         "jagoda",
         "blueberry",
-        "blueberries"
+        "blueberries",
+        "borówek"
       ],
       "portions": [
         {
@@ -5958,7 +6465,11 @@
       "synonyms": [
         "cebule",
         "onion",
-        "onions"
+        "onions",
+        "smażona cebula",
+        "cebula smażona",
+        "duszona cebula",
+        "cebula duszona"
       ],
       "portions": [
         {
@@ -6097,13 +6608,15 @@
       "ig": 26,
       "ig_source": "estimated",
       "ig_basis": "composition",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "synonyms": [
         "wiejski",
         "ser wiejski",
         "serek ziarnisty",
-        "cottage cheese"
+        "cottage cheese",
+        "serek wiejski piątnica",
+        "serka wiejskiego"
       ],
       "portions": [
         {
@@ -6120,6 +6633,11 @@
           "unit_key": "tablespoon",
           "qty": 1,
           "grams": 25
+        },
+        {
+          "unit_key": "package",
+          "qty": 1,
+          "grams": 200
         }
       ],
       "nutrition": {
@@ -6153,7 +6671,8 @@
       "synonyms": [
         "humus",
         "pasta z ciecierzycy",
-        "chickpea dip"
+        "chickpea dip",
+        "houmous"
       ],
       "portions": [
         {
@@ -6382,7 +6901,8 @@
       "synonyms": [
         "morele",
         "apricot",
-        "apricots"
+        "apricots",
+        "morela"
       ],
       "portions": [
         {
@@ -6612,7 +7132,8 @@
       "synonyms": [
         "kiszona kapusta",
         "kiszonka",
-        "sauerkraut"
+        "sauerkraut",
+        "kapusta kiszona gotowana"
       ],
       "portions": [
         {
@@ -6661,7 +7182,6 @@
         "ogórki kiszone",
         "ogorki kiszone",
         "kiszony ogórek",
-        "korniszon",
         "pickle",
         "pickles"
       ],
@@ -6699,7 +7219,7 @@
       "sugars_100g": 0.0,
       "ig": 56,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.1017/s0007114509992042",
       "source_year": 2010,
@@ -6726,6 +7246,11 @@
           "unit_key": "cup",
           "qty": 1,
           "grams": 176
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 180
         }
       ],
       "nutrition": {
@@ -6738,7 +7263,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168914"
-      }
+      },
+      "cooked_per_dry": 3.42
     },
     {
       "id": "k_makaronpelnoziarnisty",
@@ -6750,7 +7276,7 @@
       "sugars_100g": 0.9,
       "ig": 55,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.1079/bjn20051594",
       "source_year": 2005,
@@ -6760,7 +7286,8 @@
         "razowy makaron",
         "makaron pelnoziarnisty",
         "wholegrain pasta",
-        "wholemeal pasta"
+        "wholemeal pasta",
+        "whole wheat pasta"
       ],
       "portions": [
         {
@@ -6777,6 +7304,11 @@
           "unit_key": "cup",
           "qty": 1,
           "grams": 140
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 180
         }
       ],
       "nutrition": {
@@ -6789,7 +7321,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168916"
-      }
+      },
+      "cooked_per_dry": 2.34
     },
     {
       "id": "k_makaorkiszowa",
@@ -6807,7 +7340,18 @@
       "synonyms": [
         "maka orkiszowa",
         "orkisz",
-        "spelt flour"
+        "spelt flour",
+        "mąka orkiszowa jasna",
+        "mąka orkiszowa typ 2000",
+        "mąka orkiszowa 2000",
+        "mąka orkiszowa typ 450",
+        "mąka orkiszowa 630",
+        "mąka orkiszowa typ 630",
+        "mąka orkiszowa 650",
+        "mąka orkiszowa typ 650",
+        "mąka orkiszowa typ 700",
+        "mąka orkiszowa pełnoziarnista",
+        "mąka orkiszowa razowa"
       ],
       "portions": [
         {
@@ -6934,7 +7478,7 @@
     {
       "id": "k_makakukurydziana",
       "name": "Mąka kukurydziana (surowa)",
-      "name_en": "Corn flour (raw)",
+      "name_en": "Maize flour (raw)",
       "category": "Mąki i nasiona",
       "carbs_100g": 69.6,
       "fiber_100g": 7.3,
@@ -6947,8 +7491,7 @@
       "synonyms": [
         "maka kukurydziana",
         "kukurydziana",
-        "corn flour",
-        "cornflour"
+        "corn flour"
       ],
       "portions": [
         {
@@ -7000,7 +7543,11 @@
         "bułka grahamka",
         "grahamka",
         "wholemeal bread",
-        "whole wheat bread"
+        "whole wheat bread",
+        "chleb pełnoziarnisty",
+        "brown bread",
+        "whole grain bread",
+        "wholegrain bread"
       ],
       "portions": [
         {
@@ -7012,6 +7559,11 @@
           "unit_key": "slice_bread",
           "qty": 1,
           "grams": 30
+        },
+        {
+          "unit_key": "bun",
+          "qty": 1,
+          "grams": 50
         }
       ],
       "nutrition": {
@@ -7145,7 +7697,9 @@
         "orzechy ziemne",
         "arachidy",
         "peanuts",
-        "peanut"
+        "peanut",
+        "orzeszki ziemne solone",
+        "orzeszków ziemnych"
       ],
       "portions": [
         {
@@ -7242,7 +7796,8 @@
         "nerkowce",
         "orzech nerkowca",
         "cashew",
-        "cashews"
+        "cashews",
+        "cashew nuts"
       ],
       "portions": [
         {
@@ -7285,7 +7840,9 @@
       "synonyms": [
         "majonez",
         "mayo",
-        "mayonnaise"
+        "mayonnaise",
+        "majonez winiary",
+        "majonez kielecki"
       ],
       "portions": [
         {
@@ -7334,7 +7891,8 @@
         "czarna kawa",
         "espresso",
         "coffee",
-        "black coffee"
+        "black coffee",
+        "kawa rozpuszczalna"
       ],
       "portions": [
         {
@@ -7427,7 +7985,8 @@
         "fasolka",
         "fasola szparagowa",
         "green beans",
-        "string beans"
+        "string beans",
+        "fasolka szparagowa gotowana"
       ],
       "portions": [
         {
@@ -7601,7 +8160,12 @@
       "synonyms": [
         "melony",
         "cantaloupe",
-        "rockmelon"
+        "rockmelon",
+        "melon żółty",
+        "melon miodowy",
+        "melon galia",
+        "honeydew",
+        "honeydew melon"
       ],
       "portions": [
         {
@@ -7692,9 +8256,12 @@
       "synonyms": [
         "parówka",
         "parowki",
-        "hot dog",
         "frankfurter",
-        "frankfurters"
+        "frankfurters",
+        "parówki z szynki",
+        "parówki drobiowe",
+        "parówki berlinki",
+        "parówek"
       ],
       "portions": [
         {
@@ -7739,7 +8306,8 @@
         "watroba",
         "wątróbka",
         "watrobka",
-        "chicken liver"
+        "chicken liver",
+        "wątróbka smażona"
       ],
       "portions": [
         {
@@ -7782,7 +8350,10 @@
         "losos wedzony",
         "łosoś wędzony na zimno",
         "lox",
-        "smoked salmon"
+        "smoked salmon",
+        "łososia wędzonego",
+        "ryba",
+        "fish"
       ],
       "portions": [
         {
@@ -7830,8 +8401,10 @@
         "sledz",
         "śledzie",
         "sledzie",
-        "matjas",
-        "herring"
+        "herring",
+        "śledzie w occie",
+        "ryba w occie",
+        "pickled fish"
       ],
       "portions": [
         {
@@ -7920,7 +8493,8 @@
         "kiełbasa śląska",
         "kielbasa slaska",
         "sausage",
-        "polish sausage"
+        "polish sausage",
+        "kiełbasa z grilla"
       ],
       "portions": [
         {
@@ -8099,9 +8673,9 @@
       "iso_method": false,
       "synonyms": [
         "chipsy",
-        "chips",
         "crisps",
-        "potato chips"
+        "potato chips",
+        "chipsy lays"
       ],
       "portions": [
         {
@@ -8118,6 +8692,11 @@
           "unit_key": "pack_small",
           "qty": 1,
           "grams": 50
+        },
+        {
+          "unit_key": "package",
+          "qty": 1,
+          "grams": 140
         }
       ],
       "nutrition": {
@@ -8189,7 +8768,8 @@
       "barcode": null,
       "synonyms": [
         "ciasto z jabłkami",
-        "apple pie"
+        "apple pie",
+        "jabłecznik"
       ],
       "portions": [
         {
@@ -8343,6 +8923,11 @@
           "unit_key": "can",
           "qty": 1,
           "grams": 250
+        },
+        {
+          "unit_key": "can",
+          "qty": 1,
+          "grams": 500
         }
       ],
       "nutrition": {
@@ -8373,7 +8958,9 @@
       "synonyms": [
         "mleko migdałowe",
         "mleko migdalowe",
-        "almond milk"
+        "almond milk",
+        "mleko roślinne",
+        "plant milk"
       ],
       "portions": [
         {
@@ -8414,7 +9001,8 @@
       "barcode": null,
       "synonyms": [
         "keczup",
-        "catsup"
+        "catsup",
+        "tomato ketchup"
       ],
       "portions": [
         {
@@ -8589,7 +9177,7 @@
       "ig": 61,
       "ig_source": "estimated",
       "ig_basis": "composition",
-      "default_portion": 1,
+      "default_portion": 2,
       "barcode": null,
       "synonyms": [
         "dziki ryż",
@@ -8623,7 +9211,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168897"
-      }
+      },
+      "cooked_per_dry": 3.52
     },
     {
       "id": "p_pistacje",
@@ -8642,7 +9231,8 @@
       "synonyms": [
         "pistacja",
         "pistachio",
-        "pistachios"
+        "pistachios",
+        "pistacje solone"
       ],
       "portions": [
         {
@@ -8717,7 +9307,8 @@
         "db": "USDA FDC",
         "id": "172421",
         "approx": true
-      }
+      },
+      "cooked_per_dry": 3.68
     },
     {
       "id": "w_grochluskany",
@@ -8767,7 +9358,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "172429"
-      }
+      },
+      "cooked_per_dry": 3.08
     },
     {
       "id": "w_soja",
@@ -8818,7 +9410,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "174271"
-      }
+      },
+      "cooked_per_dry": 2.44
     },
     {
       "id": "w_batatpieczony",
@@ -8882,7 +9475,8 @@
       "synonyms": [
         "chlebek pita",
         "pitta",
-        "chleb pita"
+        "chleb pita",
+        "pita"
       ],
       "portions": [
         {
@@ -8966,6 +9560,7 @@
       "source_doi": "10.1079/bjn19950063",
       "source_year": 1995,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "brzoskwinie z puszki",
         "brzoskwinia w syropie",
@@ -9156,7 +9751,9 @@
         "cukierki miętowe",
         "miętówki",
         "boiled sweets",
-        "hard candies"
+        "hard candies",
+        "cukierki",
+        "sweets"
       ],
       "portions": [
         {
@@ -9341,6 +9938,7 @@
       "source_doi": "10.3945/ajcn.111.031682",
       "source_year": 2012,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "piwo 0%",
         "piwo zero",
@@ -9391,6 +9989,7 @@
       "source_doi": "10.1038/s41430-018-0160-8",
       "source_year": 2018,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "miód spadziowy jodłowy",
         "miód ze spadzi jodłowej",
@@ -9406,6 +10005,11 @@
           "unit_key": "tablespoon",
           "qty": 1,
           "grams": 20
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 7
         }
       ],
       "nutrition": {
@@ -9565,7 +10169,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "174253"
-      }
+      },
+      "cooked_per_dry": 3.19
     },
     {
       "id": "k_makaronjajeczny",
@@ -9611,7 +10216,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "168926"
-      }
+      },
+      "cooked_per_dry": 2.83
     },
     {
       "id": "o_brzoskwiniewsoku",
@@ -9628,6 +10234,7 @@
       "source_doi": "10.1079/bjn19950063",
       "source_year": 1995,
       "iso_method": false,
+      "variant": true,
       "synonyms": [
         "brzoskwinie z puszki bez cukru",
         "brzoskwinia w soku",
@@ -9949,7 +10556,7 @@
       "sugars_100g": 0.1,
       "ig": 94,
       "ig_source": "measured",
-      "default_portion": 1,
+      "default_portion": 3,
       "barcode": null,
       "source_doi": "10.1038/sj.ejcn.1601265",
       "source_year": 2001,
@@ -9975,6 +10582,11 @@
           "unit_key": "tablespoon_cooked",
           "qty": 1,
           "grams": 20
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
         }
       ],
       "nutrition": {
@@ -9987,7 +10599,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "169711"
-      }
+      },
+      "cooked_per_dry": 3.92
     },
     {
       "id": "w_fasolaczarneoczko",
@@ -10038,7 +10651,8 @@
       "nutrition_source": {
         "db": "USDA FDC",
         "id": "173759"
-      }
+      },
+      "cooked_per_dry": 3.46
     },
     {
       "id": "b_zytniopszenny",
@@ -10060,7 +10674,10 @@
         "chleb pszenno-żytni",
         "chleb żytnio-pszenny",
         "chleb baltonowski",
-        "mixed rye bread"
+        "mixed rye bread",
+        "chleb",
+        "chleba",
+        "chlebek"
       ],
       "portions": [
         {
@@ -10145,6 +10762,1886 @@
       }
     },
     {
+      "id": "p_kaszanka",
+      "name": "Kaszanka",
+      "name_en": "Black pudding (kaszanka)",
+      "category": "Mięso i wędliny",
+      "carbs_100g": 11.9,
+      "fiber_100g": 2.2,
+      "sugars_100g": 1.2,
+      "ig": 34,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "kiszka",
+        "krupniok",
+        "krupnioki",
+        "kaszanki",
+        "kiszka kaszana",
+        "black pudding",
+        "blood sausage"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 100
+        }
+      ],
+      "nutrition": {
+        "kcal": 184,
+        "protein": 9,
+        "fat": 11,
+        "sat_fat": 4.2,
+        "salt": 1.79
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 8 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "p_sledzwoleju",
+      "name": "Śledź w oleju",
+      "name_en": "Herring in oil",
+      "category": "Ryby i owoce morza",
+      "carbs_100g": 0.1,
+      "fiber_100g": 0,
+      "sugars_100g": 0,
+      "ig": 100,
+      "ig_source": "estimated",
+      "ig_basis": "glucose_upper_bound",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "śledzie w oleju",
+        "śledź a la matjas",
+        "matjas w oleju",
+        "śledzia w oleju",
+        "matjes herring",
+        "matjas",
+        "ryba w oleju",
+        "fish in oil"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 50
+        }
+      ],
+      "nutrition": {
+        "kcal": 163,
+        "protein": 12.7,
+        "fat": 12.7,
+        "sat_fat": 2.6,
+        "salt": 6.4
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 5 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "o_jablkopieczone",
+      "name": "Jabłko pieczone (bez cukru)",
+      "name_en": "Baked apple (no added sugar)",
+      "category": "Owoce",
+      "carbs_100g": 11.2,
+      "fiber_100g": 2.4,
+      "sugars_100g": 11,
+      "ig": 47,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "jabłka pieczone",
+        "pieczone jabłko",
+        "pieczone jabłka",
+        "jabłko gotowane",
+        "jabłka gotowane",
+        "gotowane jabłko",
+        "jabłko duszone",
+        "baked apples",
+        "stewed apple",
+        "cooked apple"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 53,
+        "protein": 0.3,
+        "fat": 0.4,
+        "sat_fat": 0.1,
+        "salt": 0
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "173928",
+        "approx": true
+      }
+    },
+    {
+      "id": "d_kawazbozowa",
+      "name": "Kawa zbożowa (proszek)",
+      "name_en": "Cereal coffee substitute (powder)",
+      "category": "Napoje",
+      "carbs_100g": 55.1,
+      "fiber_100g": 23.3,
+      "sugars_100g": 4.6,
+      "ig": 61,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "kawa inka",
+        "inka",
+        "kawy zbożowej",
+        "kawa zbożowa rozpuszczalna",
+        "grain coffee",
+        "coffee substitute"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 3
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 2,
+          "grams": 6
+        }
+      ],
+      "nutrition": {
+        "kcal": 360,
+        "protein": 6,
+        "fat": 2.5,
+        "sat_fat": 0.6,
+        "salt": 0.21
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174138",
+        "approx": true
+      }
+    },
+    {
+      "id": "w_ogorkikonserwowe",
+      "name": "Ogórki konserwowe",
+      "name_en": "Sweet pickled gherkins",
+      "category": "Warzywa",
+      "carbs_100g": 7.5,
+      "fiber_100g": 0.5,
+      "sugars_100g": 6,
+      "ig": 58,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "ogórek konserwowy",
+        "ogórki w occie",
+        "korniszon",
+        "korniszony",
+        "pikle",
+        "gherkins",
+        "cornichons"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 25
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 70
+        }
+      ],
+      "nutrition": {
+        "kcal": 36,
+        "protein": 0.7,
+        "fat": 0.3,
+        "sat_fat": 0.1,
+        "salt": 1.09
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 16 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "o_zurawinasuszona",
+      "name": "Żurawina suszona (słodzona)",
+      "name_en": "Dried cranberries (sweetened)",
+      "category": "Owoce",
+      "carbs_100g": 77.5,
+      "fiber_100g": 5.3,
+      "sugars_100g": 72.6,
+      "ig": 61,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "suszona żurawina",
+        "żurawiny suszone",
+        "żurawiny suszonej",
+        "dried cranberry",
+        "craisins"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "handful",
+          "qty": 1,
+          "grams": 30
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 308,
+        "protein": 0.2,
+        "fat": 1.1,
+        "sat_fat": 0.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171723"
+      }
+    },
+    {
+      "id": "p_mleczkokokosowe",
+      "name": "Mleczko kokosowe (z puszki)",
+      "name_en": "Tinned coconut milk",
+      "category": "Sosy i dodatki",
+      "carbs_100g": 3.4,
+      "fiber_100g": 0.6,
+      "sugars_100g": 2.1,
+      "ig": 38,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 2,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "mleko kokosowe",
+        "mleczka kokosowego",
+        "mleko kokosowe z puszki",
+        "coconut milk",
+        "coconut cream"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 15
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 50
+        },
+        {
+          "unit_key": "can",
+          "qty": 1,
+          "grams": 400
+        }
+      ],
+      "nutrition": {
+        "kcal": 188,
+        "protein": 1.8,
+        "fat": 18.4,
+        "sat_fat": 16.5,
+        "salt": 0.08
+      },
+      "nutrition_source": {
+        "db": "ANSES-CIQUAL 2020",
+        "id": "18041"
+      }
+    },
+    {
+      "id": "d_kokosowy",
+      "name": "Napój kokosowy (z kartonu)",
+      "name_en": "Coconut drink (carton)",
+      "category": "Napoje",
+      "carbs_100g": 2.9,
+      "fiber_100g": 0,
+      "sugars_100g": 2.5,
+      "ig": 41,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "napój kokosowy",
+        "mleko kokosowe z kartonu",
+        "mleko roślinne kokosowe",
+        "coconut milk drink",
+        "coconut drink",
+        "mleko roślinne",
+        "plant milk"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        }
+      ],
+      "nutrition": {
+        "kcal": 31,
+        "protein": 0.2,
+        "fat": 2.1,
+        "sat_fat": 2.1,
+        "salt": 0.05
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174116"
+      }
+    },
+    {
+      "id": "k_skrobiaziemniaczana",
+      "name": "Skrobia ziemniaczana",
+      "name_en": "Potato starch",
+      "category": "Mąki i nasiona",
+      "carbs_100g": 86.3,
+      "fiber_100g": 0.6,
+      "sugars_100g": 0,
+      "ig": 70,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "mąka ziemniaczana",
+        "mąki ziemniaczanej",
+        "skrobi ziemniaczanej",
+        "krochmal",
+        "potato flour",
+        "starch"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 348,
+        "protein": 0,
+        "fat": 0.2,
+        "sat_fat": 0,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "ANSES-CIQUAL 2020",
+        "id": "4090"
+      }
+    },
+    {
+      "id": "w_kukurydzapuszka",
+      "name": "Kukurydza z puszki",
+      "name_en": "Tinned sweetcorn",
+      "category": "Warzywa",
+      "carbs_100g": 12.3,
+      "fiber_100g": 2,
+      "sugars_100g": 4.4,
+      "ig": 56,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "kukurydza konserwowa",
+        "kukurydzy konserwowej",
+        "kukurydzy z puszki",
+        "canned corn",
+        "canned sweetcorn",
+        "kukurydza w puszce"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 80
+        }
+      ],
+      "nutrition": {
+        "kcal": 67,
+        "protein": 2.3,
+        "fat": 1.2,
+        "sat_fat": 0.2,
+        "salt": 0.51
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169214"
+      }
+    },
+    {
+      "id": "w_oliwkizielone",
+      "name": "Oliwki zielone",
+      "name_en": "Green olives",
+      "category": "Warzywa",
+      "carbs_100g": 0.5,
+      "fiber_100g": 3.3,
+      "sugars_100g": 0.5,
+      "ig": 100,
+      "ig_source": "estimated",
+      "ig_basis": "glucose_upper_bound",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "oliwki",
+        "oliwek",
+        "olives",
+        "olive"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 30
+        }
+      ],
+      "nutrition": {
+        "kcal": 145,
+        "protein": 1,
+        "fat": 15.3,
+        "sat_fat": 2,
+        "salt": 3.89
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169096"
+      }
+    },
+    {
+      "id": "w_groszekkonserwowy",
+      "name": "Groszek konserwowy",
+      "name_en": "Tinned peas",
+      "category": "Warzywa",
+      "carbs_100g": 8.5,
+      "fiber_100g": 4.1,
+      "sugars_100g": 4.2,
+      "ig": 47,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "groszek z puszki",
+        "groszku konserwowego",
+        "zielony groszek z puszki",
+        "canned peas"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 80
+        }
+      ],
+      "nutrition": {
+        "kcal": 69,
+        "protein": 4.4,
+        "fat": 0.4,
+        "sat_fat": 0.1,
+        "salt": 0.68
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170104",
+        "approx": true
+      }
+    },
+    {
+      "id": "w_szparagi",
+      "name": "Szparagi gotowane",
+      "name_en": "Boiled asparagus",
+      "category": "Warzywa",
+      "carbs_100g": 2.1,
+      "fiber_100g": 2,
+      "sugars_100g": 1.3,
+      "ig": 30,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "szparagi",
+        "szparagów",
+        "gotowane szparagi",
+        "szparagi zielone",
+        "szparagi białe",
+        "asparagus"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 150
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 15
+        }
+      ],
+      "nutrition": {
+        "kcal": 22,
+        "protein": 2.4,
+        "fat": 0.2,
+        "sat_fat": 0,
+        "salt": 0.04
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "168390"
+      }
+    },
+    {
+      "id": "p_wiorkikokosowe",
+      "name": "Wiórki kokosowe",
+      "name_en": "Desiccated coconut (unsweetened)",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 7.4,
+      "fiber_100g": 16.3,
+      "sugars_100g": 7.4,
+      "ig": 99,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 2,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "wiórków kokosowych",
+        "kokos suszony",
+        "coconut flakes",
+        "shredded coconut"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 5
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 2,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 660,
+        "protein": 6.9,
+        "fat": 64.5,
+        "sat_fat": 57.2,
+        "salt": 0.09
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170170"
+      }
+    },
+    {
+      "id": "d_colazero",
+      "name": "Cola bez cukru",
+      "name_en": "Diet cola",
+      "category": "Napoje",
+      "carbs_100g": 0.1,
+      "fiber_100g": 0,
+      "sugars_100g": 0,
+      "ig": 100,
+      "ig_source": "estimated",
+      "ig_basis": "glucose_upper_bound",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "cola zero",
+        "coca-cola zero",
+        "coca cola zero",
+        "coca cola light",
+        "pepsi max",
+        "pepsi zero",
+        "cola light",
+        "diet coke",
+        "coke zero",
+        "sugar-free cola"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        },
+        {
+          "unit_key": "can",
+          "qty": 1,
+          "grams": 330
+        },
+        {
+          "unit_key": "bottle_small",
+          "qty": 1,
+          "grams": 500
+        }
+      ],
+      "nutrition": {
+        "kcal": 1,
+        "protein": 0.1,
+        "fat": 0,
+        "sat_fat": 0,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174850"
+      }
+    },
+    {
+      "id": "k_makapelnoziarnista",
+      "name": "Mąka pszenna pełnoziarnista (surowa)",
+      "name_en": "Wholemeal wheat flour (raw)",
+      "category": "Mąki i nasiona",
+      "carbs_100g": 61.3,
+      "fiber_100g": 10.7,
+      "sugars_100g": 0.4,
+      "ig": 60,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "mąka pełnoziarnista",
+        "mąka pszenna razowa",
+        "mąka pszenna typ 2000",
+        "mąka graham",
+        "mąka pszenna typ 1850",
+        "whole wheat flour",
+        "wholemeal flour"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 120
+        }
+      ],
+      "nutrition": {
+        "kcal": 340,
+        "protein": 13.2,
+        "fat": 2.5,
+        "sat_fat": 0.4,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "168893"
+      }
+    },
+    {
+      "id": "k_platkiorkiszowe",
+      "name": "Płatki orkiszowe",
+      "name_en": "Spelt flakes (dry)",
+      "category": "Płatki i musli",
+      "carbs_100g": 59.5,
+      "fiber_100g": 10.7,
+      "sugars_100g": 6.8,
+      "ig": 61,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "płatków orkiszowych",
+        "spelt flakes",
+        "rolled spelt"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 40
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 338,
+        "protein": 14.6,
+        "fat": 2.4,
+        "sat_fat": 0.4,
+        "salt": 0.02
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169745"
+      }
+    },
+    {
+      "id": "p_smalec",
+      "name": "Smalec",
+      "name_en": "Lard",
+      "category": "Tłuszcze",
+      "carbs_100g": 0,
+      "fiber_100g": 0,
+      "sugars_100g": 0,
+      "ig": 0,
+      "ig_source": "estimated",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "smalcu",
+        "smalec wieprzowy",
+        "smalec gęsi",
+        "lard"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 896,
+        "protein": 0,
+        "fat": 99.5,
+        "sat_fat": 41.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "ANSES-CIQUAL 2020",
+        "id": "16520"
+      }
+    },
+    {
+      "id": "w_kapustagotowana",
+      "name": "Kapusta biała gotowana",
+      "name_en": "Boiled white cabbage",
+      "category": "Warzywa",
+      "carbs_100g": 3.6,
+      "fiber_100g": 1.9,
+      "sugars_100g": 2.8,
+      "ig": 52,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "gotowana kapusta",
+        "kapusta gotowana",
+        "kapusta duszona",
+        "boiled cabbage",
+        "cooked cabbage"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 23,
+        "protein": 1.3,
+        "fat": 0.1,
+        "sat_fat": 0,
+        "salt": 0.02
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169976"
+      }
+    },
+    {
+      "id": "k_platkijaglane",
+      "name": "Płatki jaglane",
+      "name_en": "Millet flakes (dry)",
+      "category": "Płatki i musli",
+      "carbs_100g": 71.6,
+      "fiber_100g": 3.5,
+      "sugars_100g": 1.7,
+      "ig": 62,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "płatków jaglanych",
+        "płatki z prosa",
+        "millet flakes"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 40
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 10
+        }
+      ],
+      "nutrition": {
+        "kcal": 382,
+        "protein": 10.8,
+        "fat": 4.3,
+        "sat_fat": 0.5,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "172023",
+        "approx": true
+      }
+    },
+    {
+      "id": "s_galaretka",
+      "name": "Galaretka owocowa (gotowa)",
+      "name_en": "Fruit jelly (made up)",
+      "category": "Słodycze",
+      "carbs_100g": 14.2,
+      "fiber_100g": 0,
+      "sugars_100g": 13.5,
+      "ig": 57,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "galaretka",
+        "galaretki",
+        "galaretka z cukrem",
+        "jelly",
+        "jello",
+        "gelatin dessert"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "dessert_serving",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 60,
+        "protein": 1.2,
+        "fat": 0,
+        "sat_fat": 0,
+        "salt": 0.19
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169596"
+      }
+    },
+    {
+      "id": "n_smietanka",
+      "name": "Śmietanka 30–36%",
+      "name_en": "Whipping cream (30–36% fat)",
+      "category": "Nabiał",
+      "carbs_100g": 2.8,
+      "fiber_100g": 0,
+      "sugars_100g": 2.8,
+      "ig": 48,
+      "ig_source": "estimated",
+      "ig_basis": "lactose",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/ajcn/74.1.96",
+      "source_year": 2001,
+      "iso_method": false,
+      "synonyms": [
+        "śmietanka",
+        "śmietanki",
+        "śmietanka 30%",
+        "śmietanka 36%",
+        "heavy cream",
+        "śmietana 30%",
+        "śmietana 36%",
+        "double cream"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 15
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 5
+        }
+      ],
+      "nutrition": {
+        "kcal": 340,
+        "protein": 2.8,
+        "fat": 36.1,
+        "sat_fat": 23,
+        "salt": 0.07
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170859"
+      }
+    },
+    {
+      "id": "p_orzechypekan",
+      "name": "Pekany (orzechy pekan)",
+      "name_en": "Pecans",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 4.3,
+      "fiber_100g": 9.6,
+      "sugars_100g": 4,
+      "ig": 63,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "orzechy pekan",
+        "orzech pekan",
+        "orzechów pekan",
+        "pekan",
+        "pecan nuts"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "handful",
+          "qty": 1,
+          "grams": 30
+        }
+      ],
+      "nutrition": {
+        "kcal": 691,
+        "protein": 9.2,
+        "fat": 72,
+        "sat_fat": 6.2,
+        "salt": 0
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170182"
+      }
+    },
+    {
+      "id": "p_sezam",
+      "name": "Sezam",
+      "name_en": "Sesame seeds",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 11.7,
+      "fiber_100g": 11.8,
+      "sugars_100g": 0.3,
+      "ig": 3,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "ziarna sezamu",
+        "nasiona sezamu",
+        "sezamu",
+        "sesame"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 9
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 3
+        }
+      ],
+      "nutrition": {
+        "kcal": 573,
+        "protein": 17.7,
+        "fat": 49.7,
+        "sat_fat": 7,
+        "salt": 0.03
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170150"
+      }
+    },
+    {
+      "id": "p_serkitopione",
+      "name": "Serki topione",
+      "name_en": "Processed cheese",
+      "category": "Nabiał",
+      "carbs_100g": 6,
+      "fiber_100g": 0,
+      "sugars_100g": 5.4,
+      "ig": 26,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "ser topiony",
+        "serek topiony",
+        "sery topione",
+        "serki topione w trójkącikach",
+        "ser kremowy topiony",
+        "cheese spread",
+        "cheese triangles"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 219,
+        "protein": 12,
+        "fat": 16,
+        "sat_fat": 11,
+        "salt": 2
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 26 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "p_pasztet",
+      "name": "Pasztet",
+      "name_en": "Pâté",
+      "category": "Mięso i wędliny",
+      "carbs_100g": 4.1,
+      "fiber_100g": 1.3,
+      "sugars_100g": 1,
+      "ig": 36,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "pasztety",
+        "pasztet drobiowy",
+        "pasztet wieprzowy",
+        "pasztet pieczony",
+        "pasztetu",
+        "pate",
+        "liver pate"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "slice_round",
+          "qty": 1,
+          "grams": 30
+        }
+      ],
+      "nutrition": {
+        "kcal": 211,
+        "protein": 9.1,
+        "fat": 16,
+        "sat_fat": 6,
+        "salt": 1.4
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 52 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "p_kabanosy",
+      "name": "Kabanosy",
+      "name_en": "Kabanos (thin dry sausages)",
+      "category": "Mięso i wędliny",
+      "carbs_100g": 3.9,
+      "fiber_100g": 0.7,
+      "sugars_100g": 1.5,
+      "ig": 33,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "kabanos",
+        "kabanosów",
+        "kabanosy drobiowe",
+        "kabanosy wieprzowe",
+        "dry sausage sticks"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 30
+        }
+      ],
+      "nutrition": {
+        "kcal": 470,
+        "protein": 26,
+        "fat": 39,
+        "sat_fat": 15,
+        "salt": 3.05
+      },
+      "nutrition_source": {
+        "db": "Open Food Facts",
+        "id": "mediana 71 etykiet",
+        "approx": true
+      }
+    },
+    {
+      "id": "d_sokmarchwiowy",
+      "name": "Sok marchwiowy",
+      "name_en": "Carrot juice",
+      "category": "Napoje",
+      "carbs_100g": 8.5,
+      "fiber_100g": 0.8,
+      "sugars_100g": 3.9,
+      "ig": 60,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "sok z marchwi",
+        "sok z marchewki",
+        "soku z marchwi",
+        "marchwiowy",
+        "sok marchewkowy"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        },
+        {
+          "unit_key": "cup_small",
+          "qty": 1,
+          "grams": 200
+        }
+      ],
+      "nutrition": {
+        "kcal": 40,
+        "protein": 1,
+        "fat": 0.2,
+        "sat_fat": 0,
+        "salt": 0.17
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170491"
+      }
+    },
+    {
+      "id": "o_jablkasuszone",
+      "name": "Jabłka suszone",
+      "name_en": "Dried apples",
+      "category": "Owoce",
+      "carbs_100g": 57.2,
+      "fiber_100g": 8.7,
+      "sugars_100g": 57.2,
+      "ig": 45,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "suszone jabłka",
+        "suszone jabłko",
+        "jabłko suszone",
+        "apple rings",
+        "dried apple"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "handful",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 243,
+        "protein": 0.9,
+        "fat": 0.3,
+        "sat_fat": 0.1,
+        "salt": 0.22
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171691"
+      }
+    },
+    {
+      "id": "d_wodakokosowa",
+      "name": "Woda kokosowa",
+      "name_en": "Coconut water",
+      "category": "Napoje",
+      "carbs_100g": 4.2,
+      "fiber_100g": 0,
+      "sugars_100g": 3.9,
+      "ig": 47,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "wody kokosowej",
+        "sok kokosowy",
+        "coconut water drink"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "cup",
+          "qty": 1,
+          "grams": 250
+        }
+      ],
+      "nutrition": {
+        "kcal": 18,
+        "protein": 0.2,
+        "fat": 0,
+        "sat_fat": 0,
+        "salt": 0.07
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174831"
+      }
+    },
+    {
+      "id": "p_sossojowy",
+      "name": "Sos sojowy",
+      "name_en": "Soy sauce",
+      "category": "Sosy i dodatki",
+      "carbs_100g": 4.1,
+      "fiber_100g": 0.8,
+      "sugars_100g": 0.4,
+      "ig": 36,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "sosu sojowego",
+        "shoyu",
+        "soya sauce"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 5
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 15
+        }
+      ],
+      "nutrition": {
+        "kcal": 53,
+        "protein": 8.1,
+        "fat": 0.6,
+        "sat_fat": 0.1,
+        "salt": 13.73
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174277"
+      }
+    },
+    {
+      "id": "p_mak",
+      "name": "Nasiona maku",
+      "name_en": "Poppy seeds",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 8.6,
+      "fiber_100g": 19.5,
+      "sugars_100g": 3,
+      "ig": 21,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "mak",
+        "mak niebieski",
+        "mak suchy",
+        "maku",
+        "poppy seed"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 9
+        },
+        {
+          "unit_key": "teaspoon",
+          "qty": 1,
+          "grams": 3
+        }
+      ],
+      "nutrition": {
+        "kcal": 525,
+        "protein": 18,
+        "fat": 41.6,
+        "sat_fat": 4.5,
+        "salt": 0.07
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171330"
+      }
+    },
+    {
+      "id": "w_selernaciowy",
+      "name": "Seler naciowy",
+      "name_en": "Celery (raw)",
+      "category": "Warzywa",
+      "carbs_100g": 1.4,
+      "fiber_100g": 1.6,
+      "sugars_100g": 1.3,
+      "ig": 72,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 2,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "selera naciowego",
+        "łodygi selera",
+        "celery stalks"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 40
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 80
+        }
+      ],
+      "nutrition": {
+        "kcal": 14,
+        "protein": 0.7,
+        "fat": 0.2,
+        "sat_fat": 0,
+        "salt": 0.2
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "169988"
+      }
+    },
+    {
+      "id": "k_kaszakukurydziana",
+      "name": "Polenta (kasza kukurydziana, gotowana)",
+      "name_en": "Boiled polenta (corn grits)",
+      "category": "Kasze i ryż",
+      "carbs_100g": 13.2,
+      "fiber_100g": 0.7,
+      "sugars_100g": 0.1,
+      "ig": 65,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "kasza kukurydziana",
+        "kaszka kukurydziana",
+        "kaszy kukurydzianej",
+        "mamałyga",
+        "grits",
+        "cornmeal porridge"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "tablespoon_cooked",
+          "qty": 1,
+          "grams": 20
+        },
+        {
+          "unit_key": "serving_plate",
+          "qty": 1,
+          "grams": 150
+        }
+      ],
+      "nutrition": {
+        "kcal": 65,
+        "protein": 1.2,
+        "fat": 0.4,
+        "sat_fat": 0.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "171672"
+      },
+      "cooked_per_dry": 5.91
+    },
+    {
+      "id": "p_ricotta",
+      "name": "Ricotta",
+      "name_en": "Ricotta cheese",
+      "category": "Nabiał",
+      "carbs_100g": 4,
+      "fiber_100g": 0,
+      "sugars_100g": 4,
+      "ig": 48,
+      "ig_source": "estimated",
+      "ig_basis": "lactose",
+      "default_portion": 1,
+      "barcode": null,
+      "source_doi": "10.1093/ajcn/74.1.96",
+      "source_year": 2001,
+      "iso_method": false,
+      "synonyms": [
+        "ser ricotta",
+        "serek ricotta",
+        "ricotty"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 50
+        },
+        {
+          "unit_key": "tablespoon",
+          "qty": 1,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 158,
+        "protein": 8.8,
+        "fat": 11.9,
+        "sat_fat": 8.1,
+        "salt": 0.3
+      },
+      "nutrition_source": {
+        "db": "ANSES-CIQUAL 2020",
+        "id": "19585"
+      }
+    },
+    {
+      "id": "p_orzechybrazylijskie",
+      "name": "Orzechy brazylijskie",
+      "name_en": "Brazil nuts",
+      "category": "Orzechy i nasiona",
+      "carbs_100g": 4.2,
+      "fiber_100g": 7.5,
+      "sugars_100g": 2.3,
+      "ig": 39,
+      "ig_source": "estimated",
+      "ig_basis": "sugar_profile",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "orzech brazylijski",
+        "orzechów brazylijskich",
+        "brazil nut"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "handful",
+          "qty": 1,
+          "grams": 30
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 5
+        }
+      ],
+      "nutrition": {
+        "kcal": 659,
+        "protein": 14.3,
+        "fat": 67.1,
+        "sat_fat": 16.1,
+        "salt": 0.01
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "170569"
+      }
+    },
+    {
+      "id": "p_salami",
+      "name": "Salami",
+      "name_en": "Salami slices",
+      "category": "Mięso i wędliny",
+      "carbs_100g": 1.2,
+      "fiber_100g": 0,
+      "sugars_100g": 1.2,
+      "ig": 31,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "kiełbasa salami",
+        "salami włoskie",
+        "salami w plastrach"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "slice_round",
+          "qty": 1,
+          "grams": 5
+        },
+        {
+          "unit_key": "slice_round",
+          "qty": 4,
+          "grams": 20
+        }
+      ],
+      "nutrition": {
+        "kcal": 425,
+        "protein": 21.7,
+        "fat": 37,
+        "sat_fat": 13.1,
+        "salt": 4.73
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "174603"
+      }
+    },
+    {
+      "id": "p_wieprzowinamielona",
+      "name": "Wieprzowina mielona (smażona)",
+      "name_en": "Fried minced pork",
+      "category": "Mięso i wędliny",
+      "carbs_100g": 0,
+      "fiber_100g": 0,
+      "sugars_100g": 0,
+      "ig": 0,
+      "ig_source": "estimated",
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "mięso mielone",
+        "mięso mielone wieprzowe",
+        "mięsa mielonego",
+        "mielone wieprzowe",
+        "minced pork",
+        "ground pork"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 125
+        }
+      ],
+      "nutrition": {
+        "kcal": 297,
+        "protein": 25.7,
+        "fat": 20.8,
+        "sat_fat": 7.7,
+        "salt": 0.18
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "167903"
+      }
+    },
+    {
+      "id": "b_bulkahamburger",
+      "name": "Bułka do hamburgera",
+      "name_en": "Burger bun",
+      "category": "Pieczywo",
+      "carbs_100g": 48.3,
+      "fiber_100g": 1.8,
+      "sugars_100g": 7.3,
+      "ig": 60,
+      "ig_source": "estimated",
+      "ig_basis": "composition",
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "bułka hamburgerowa",
+        "bułka do burgera",
+        "bułka do hot doga",
+        "bułki do hamburgerów",
+        "hamburger bun",
+        "hot dog roll"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "bun",
+          "qty": 1,
+          "grams": 53
+        }
+      ],
+      "nutrition": {
+        "kcal": 279,
+        "protein": 9.8,
+        "fat": 3.9,
+        "sat_fat": 0.8,
+        "salt": 1.24
+      },
+      "nutrition_source": {
+        "db": "USDA FDC",
+        "id": "172796"
+      }
+    },
+    {
       "id": "r_owsianka",
       "name": "Owsianka na mleku",
       "name_en": "Porridge made with milk",
@@ -10155,14 +12652,15 @@
       "ig": 54,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 54.47,
+      "ig_exact": 54.28,
       "default_portion": 1,
       "barcode": null,
       "synonyms": [
         "owsianka",
         "płatki owsiane na mleku",
         "porridge",
-        "oatmeal"
+        "oatmeal",
+        "gotowane płatki owsiane"
       ],
       "portions": [
         {
@@ -10205,7 +12703,7 @@
       "ig": 61,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 60.98,
+      "ig_exact": 61.15,
       "default_portion": 2,
       "barcode": null,
       "synonyms": [
@@ -10275,9 +12773,9 @@
       "synonyms": [
         "placki ziemniaczane",
         "placek ziemniaczany",
-        "babka ziemniaczana",
         "potato pancakes",
-        "latkes"
+        "latkes",
+        "placków ziemniaczanych"
       ],
       "portions": [
         {
@@ -10337,7 +12835,7 @@
       "ig": 66,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 66.07,
+      "ig_exact": 65.91,
       "default_portion": 2,
       "barcode": null,
       "synonyms": [
@@ -10362,6 +12860,11 @@
           "unit_key": "serving",
           "qty": 1,
           "grams": 160.0
+        },
+        {
+          "unit_key": "piece",
+          "qty": 10,
+          "grams": 320.0
         }
       ],
       "nutrition": {
@@ -10409,7 +12912,7 @@
       "ig": 73,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 73.22,
+      "ig_exact": 74.67,
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
@@ -10479,7 +12982,7 @@
       "ig": 64,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 64.14,
+      "ig_exact": 64.24,
       "default_portion": 2,
       "barcode": null,
       "synonyms": [
@@ -10545,7 +13048,7 @@
       "ig": 69,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 68.64,
+      "ig_exact": 68.82,
       "default_portion": 2,
       "barcode": null,
       "synonyms": [
@@ -10608,7 +13111,7 @@
       "ig": 53,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 53.09,
+      "ig_exact": 53.5,
       "default_portion": 1,
       "barcode": null,
       "synonyms": [
@@ -10616,7 +13119,8 @@
         "rosol",
         "zupa rosół",
         "chicken soup",
-        "chicken noodle soup"
+        "chicken noodle soup",
+        "rosół drobiowy"
       ],
       "portions": [
         {
@@ -10667,7 +13171,7 @@
       "ig": 32,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 32.43,
+      "ig_exact": 32.48,
       "default_portion": 1,
       "barcode": null,
       "synonyms": [
@@ -10729,7 +13233,7 @@
       "ig": 100,
       "ig_source": "estimated",
       "ig_basis": "dish",
-      "ig_exact": 100.0,
+      "ig_exact": 93.75,
       "default_portion": 1,
       "barcode": null,
       "ig_applicable": false,
@@ -10766,6 +13270,1007 @@
         {
           "id": "p_maslo",
           "grams": 10
+        }
+      ]
+    },
+    {
+      "id": "r_kebab",
+      "name": "Kebab z kurczakiem (w picie)",
+      "name_en": "Chicken kebab in pita bread",
+      "category": "Dania",
+      "carbs_100g": 14.7,
+      "fiber_100g": 1.0,
+      "sugars_100g": 1.4,
+      "ig": 67,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 67.26,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "kebab",
+        "kebab w bułce",
+        "kebab w picie",
+        "kebaba",
+        "döner kebab",
+        "doner kebab",
+        "chicken kebab"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 355.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 175,
+        "protein": 11.7,
+        "fat": 6.9,
+        "sat_fat": 1.5,
+        "salt": 0.51
+      },
+      "recipe": [
+        {
+          "id": "b_pita",
+          "grams": 90
+        },
+        {
+          "id": "p_kurczakudko",
+          "grams": 130
+        },
+        {
+          "id": "w_kapusta",
+          "grams": 50
+        },
+        {
+          "id": "w_pomidor",
+          "grams": 30
+        },
+        {
+          "id": "w_ogorek",
+          "grams": 20
+        },
+        {
+          "id": "p_majonez",
+          "grams": 15
+        },
+        {
+          "id": "n_jogurtnat",
+          "grams": 20
+        }
+      ]
+    },
+    {
+      "id": "r_kluskislaskie",
+      "name": "Kluski śląskie",
+      "name_en": "Silesian potato dumplings",
+      "category": "Dania",
+      "carbs_100g": 29.6,
+      "fiber_100g": 1.5,
+      "sugars_100g": 0.8,
+      "ig": 73,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 73.31,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "kluski",
+        "klusek śląskich",
+        "kluska śląska",
+        "silesian dumplings",
+        "potato dumplings"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 200.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 138,
+        "protein": 1.8,
+        "fat": 0.5,
+        "sat_fat": 0.1,
+        "salt": 0.02
+      },
+      "recipe": [
+        {
+          "id": "w_ziemniak",
+          "grams": 155
+        },
+        {
+          "id": "k_skrobiaziemniaczana",
+          "grams": 38
+        },
+        {
+          "id": "p_jajko",
+          "grams": 7
+        }
+      ]
+    },
+    {
+      "id": "r_golabki",
+      "name": "Gołąbki z sosem (2 sztuki)",
+      "name_en": "Stuffed cabbage rolls in tomato sauce (2)",
+      "category": "Dania",
+      "carbs_100g": 8.4,
+      "fiber_100g": 1.0,
+      "sugars_100g": 1.7,
+      "ig": 65,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 64.15,
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "gołąbki",
+        "gołąbek",
+        "gołąbków",
+        "gołąbki w sosie pomidorowym",
+        "stuffed cabbage",
+        "cabbage rolls"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 180.0
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 360.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 121,
+        "protein": 7.0,
+        "fat": 6.2,
+        "sat_fat": 1.8,
+        "salt": 0.25
+      },
+      "recipe": [
+        {
+          "id": "w_kapustagotowana",
+          "grams": 120
+        },
+        {
+          "id": "k_ryzbialy",
+          "grams": 80
+        },
+        {
+          "id": "p_wieprzowinamielona",
+          "grams": 80
+        },
+        {
+          "id": "w_sospomidorowy",
+          "grams": 60
+        },
+        {
+          "id": "w_cebula",
+          "grams": 15
+        },
+        {
+          "id": "p_olejrzepakowy",
+          "grams": 5
+        }
+      ]
+    },
+    {
+      "id": "r_kawazmlekiem",
+      "name": "Kawa z mlekiem",
+      "name_en": "Coffee with milk",
+      "category": "Napoje",
+      "carbs_100g": 1.0,
+      "fiber_100g": 0.0,
+      "sugars_100g": 1.0,
+      "ig": 34,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 32.0,
+      "default_portion": 1,
+      "barcode": null,
+      "ig_applicable": false,
+      "synonyms": [
+        "kawa z mlekiem bez cukru",
+        "kawa biała",
+        "biała kawa",
+        "kawy z mlekiem",
+        "white coffee"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "mug",
+          "qty": 1,
+          "grams": 250.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 13,
+        "protein": 0.7,
+        "fat": 0.6,
+        "sat_fat": 0.4,
+        "salt": 0.03
+      },
+      "recipe": [
+        {
+          "id": "d_kawa",
+          "grams": 200
+        },
+        {
+          "id": "n_mleko2",
+          "grams": 50
+        }
+      ]
+    },
+    {
+      "id": "r_salatkajarzynowa",
+      "name": "Sałatka jarzynowa",
+      "name_en": "Polish vegetable salad with mayonnaise",
+      "category": "Dania",
+      "carbs_100g": 7.4,
+      "fiber_100g": 1.8,
+      "sugars_100g": 1.9,
+      "ig": 68,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 68.03,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "sałatka warzywna",
+        "sałatki jarzynowej",
+        "sałatka z majonezem",
+        "sałatka olivier",
+        "russian salad",
+        "olivier salad"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 145.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 158,
+        "protein": 3.3,
+        "fat": 12.0,
+        "sat_fat": 2.1,
+        "salt": 0.62
+      },
+      "recipe": [
+        {
+          "id": "w_ziemniak",
+          "grams": 40
+        },
+        {
+          "id": "w_marchew",
+          "grams": 25
+        },
+        {
+          "id": "w_groszekkonserwowy",
+          "grams": 25
+        },
+        {
+          "id": "p_jajko",
+          "grams": 20
+        },
+        {
+          "id": "w_ogorekkiszony",
+          "grams": 15
+        },
+        {
+          "id": "p_majonez",
+          "grams": 20
+        }
+      ]
+    },
+    {
+      "id": "r_zurek",
+      "name": "Żurek z kiełbasą i jajkiem",
+      "name_en": "Sour rye soup with sausage and egg (żurek)",
+      "category": "Dania",
+      "carbs_100g": 3.1,
+      "fiber_100g": 1.4,
+      "sugars_100g": 0.4,
+      "ig": 51,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 50.69,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "żurek",
+        "żurku",
+        "barszcz biały",
+        "biały barszcz",
+        "zupa żurek",
+        "sour rye soup"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 350.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 75,
+        "protein": 3.3,
+        "fat": 5.0,
+        "sat_fat": 1.9,
+        "salt": 0.27
+      },
+      "recipe": [
+        {
+          "id": "k_makazytnia",
+          "grams": 20
+        },
+        {
+          "id": "p_kielbasa",
+          "grams": 40
+        },
+        {
+          "id": "p_jajko",
+          "grams": 25
+        },
+        {
+          "id": "n_smietana",
+          "grams": 20
+        },
+        {
+          "id": "water",
+          "grams": 245
+        }
+      ]
+    },
+    {
+      "id": "r_kotletschabowy",
+      "name": "Kotlet schabowy (panierowany)",
+      "name_en": "Breaded pork cutlet",
+      "category": "Dania",
+      "carbs_100g": 10.1,
+      "fiber_100g": 0.6,
+      "sugars_100g": 0.7,
+      "ig": 61,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 61.7,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "schabowy",
+        "schabowego",
+        "kotlet",
+        "kotlety schabowe",
+        "schabowy w panierce",
+        "pork schnitzel",
+        "sznycel"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 138.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 245,
+        "protein": 22.5,
+        "fat": 11.7,
+        "sat_fat": 2.2,
+        "salt": 0.31
+      },
+      "recipe": [
+        {
+          "id": "p_schab",
+          "grams": 100
+        },
+        {
+          "id": "b_bulkatarta",
+          "grams": 15
+        },
+        {
+          "id": "k_makapszenna",
+          "grams": 5
+        },
+        {
+          "id": "p_jajko",
+          "grams": 10
+        },
+        {
+          "id": "p_olejrzepakowy",
+          "grams": 8
+        }
+      ]
+    },
+    {
+      "id": "r_barszczczerwony",
+      "name": "Barszcz czerwony (czysty)",
+      "name_en": "Clear beetroot soup (barszcz)",
+      "category": "Dania",
+      "carbs_100g": 3.7,
+      "fiber_100g": 0.7,
+      "sugars_100g": 3.7,
+      "ig": 52,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 51.35,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "barszcz",
+        "barszczu",
+        "barszczyk",
+        "barszcz czerwony",
+        "zupa buraczkowa",
+        "borscht",
+        "beetroot soup"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "bowl",
+          "qty": 1,
+          "grams": 300.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 19,
+        "protein": 0.6,
+        "fat": 0.1,
+        "sat_fat": 0.0,
+        "salt": 0.06
+      },
+      "recipe": [
+        {
+          "id": "w_buraki",
+          "grams": 100
+        },
+        {
+          "id": "s_cukier",
+          "grams": 3
+        },
+        {
+          "id": "water",
+          "grams": 197
+        }
+      ]
+    },
+    {
+      "id": "r_kopytka",
+      "name": "Kopytka",
+      "name_en": "Polish potato gnocchi (kopytka)",
+      "category": "Dania",
+      "carbs_100g": 27.5,
+      "fiber_100g": 1.9,
+      "sugars_100g": 0.8,
+      "ig": 70,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 70.0,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "kopytek",
+        "kluski kopytka",
+        "gnocchi",
+        "potato gnocchi"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 200.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 145,
+        "protein": 4.0,
+        "fat": 0.8,
+        "sat_fat": 0.2,
+        "salt": 0.03
+      },
+      "recipe": [
+        {
+          "id": "w_ziemniak",
+          "grams": 150
+        },
+        {
+          "id": "k_makapszenna",
+          "grams": 40
+        },
+        {
+          "id": "p_jajko",
+          "grams": 10
+        }
+      ]
+    },
+    {
+      "id": "r_pomidorowa",
+      "name": "Zupa pomidorowa z makaronem",
+      "name_en": "Tomato soup with pasta",
+      "category": "Dania",
+      "carbs_100g": 5.8,
+      "fiber_100g": 0.9,
+      "sugars_100g": 1.4,
+      "ig": 51,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 51.72,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "pomidorowa",
+        "zupa pomidorowa",
+        "pomidorowej",
+        "pomidorówka",
+        "tomato soup"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 350.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 38,
+        "protein": 1.2,
+        "fat": 1.0,
+        "sat_fat": 0.4,
+        "salt": 0.35
+      },
+      "recipe": [
+        {
+          "id": "k_makaronaldente",
+          "grams": 60
+        },
+        {
+          "id": "w_sospomidorowy",
+          "grams": 100
+        },
+        {
+          "id": "n_smietana",
+          "grams": 15
+        },
+        {
+          "id": "w_marchew",
+          "grams": 15
+        },
+        {
+          "id": "water",
+          "grams": 160
+        }
+      ]
+    },
+    {
+      "id": "r_ogorkowa",
+      "name": "Zupa ogórkowa",
+      "name_en": "Sour cucumber soup",
+      "category": "Dania",
+      "carbs_100g": 4.6,
+      "fiber_100g": 0.7,
+      "sugars_100g": 0.7,
+      "ig": 72,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 72.05,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "ogórkowa",
+        "ogórkowej",
+        "zupa z ogórków kiszonych",
+        "cucumber soup",
+        "pickle soup"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 350.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 32,
+        "protein": 0.6,
+        "fat": 0.9,
+        "sat_fat": 0.4,
+        "salt": 0.3
+      },
+      "recipe": [
+        {
+          "id": "w_ziemniak",
+          "grams": 80
+        },
+        {
+          "id": "w_ogorekkiszony",
+          "grams": 50
+        },
+        {
+          "id": "w_marchew",
+          "grams": 20
+        },
+        {
+          "id": "n_smietana",
+          "grams": 15
+        },
+        {
+          "id": "water",
+          "grams": 185
+        }
+      ]
+    },
+    {
+      "id": "r_kotletmielony",
+      "name": "Kotlet mielony",
+      "name_en": "Fried minced meat cutlet",
+      "category": "Dania",
+      "carbs_100g": 8.1,
+      "fiber_100g": 0.6,
+      "sugars_100g": 1.0,
+      "ig": 59,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 59.44,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "mielony",
+        "mielone",
+        "kotlety mielone",
+        "kotleta mielonego",
+        "klops",
+        "minced cutlet",
+        "meat patty"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 108.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 306,
+        "protein": 20.4,
+        "fat": 20.5,
+        "sat_fat": 6.1,
+        "salt": 0.35
+      },
+      "recipe": [
+        {
+          "id": "p_wieprzowinamielona",
+          "grams": 75
+        },
+        {
+          "id": "b_bulkatarta",
+          "grams": 12
+        },
+        {
+          "id": "w_cebula",
+          "grams": 8
+        },
+        {
+          "id": "p_jajko",
+          "grams": 8
+        },
+        {
+          "id": "p_olejrzepakowy",
+          "grams": 5
+        }
+      ]
+    },
+    {
+      "id": "r_spaghettibolognese",
+      "name": "Spaghetti bolognese",
+      "name_en": "Spaghetti Bolognese",
+      "category": "Dania",
+      "carbs_100g": 14.0,
+      "fiber_100g": 1.3,
+      "sugars_100g": 1.3,
+      "ig": 53,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 53.0,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "spaghetti",
+        "spagetti",
+        "makaron z mięsem i sosem",
+        "makaron po bolońsku",
+        "spag bol"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "plate",
+          "qty": 1,
+          "grams": 345.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 121,
+        "protein": 6.5,
+        "fat": 3.9,
+        "sat_fat": 1.1,
+        "salt": 0.34
+      },
+      "recipe": [
+        {
+          "id": "k_makaronaldente",
+          "grams": 180
+        },
+        {
+          "id": "p_wolowinamielona",
+          "grams": 70
+        },
+        {
+          "id": "w_sospomidorowy",
+          "grams": 90
+        },
+        {
+          "id": "p_oliwa",
+          "grams": 5
+        }
+      ]
+    },
+    {
+      "id": "r_pierogizmiesem",
+      "name": "Pierogi z mięsem (8 sztuk)",
+      "name_en": "Pierogi with meat (8)",
+      "category": "Dania",
+      "carbs_100g": 24.6,
+      "fiber_100g": 1.0,
+      "sugars_100g": 0.5,
+      "ig": 63,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 63.18,
+      "default_portion": 2,
+      "barcode": null,
+      "synonyms": [
+        "pierogi z mięsem",
+        "pierogów z mięsem",
+        "pieróg z mięsem",
+        "meat dumplings"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "piece",
+          "qty": 1,
+          "grams": 29.0
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 231.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 221,
+        "protein": 11.2,
+        "fat": 7.7,
+        "sat_fat": 1.8,
+        "salt": 0.07
+      },
+      "recipe": [
+        {
+          "id": "k_makapszenna",
+          "grams": 75
+        },
+        {
+          "id": "water",
+          "grams": 38
+        },
+        {
+          "id": "p_wolowinamielona",
+          "grams": 90
+        },
+        {
+          "id": "w_cebula",
+          "grams": 20
+        },
+        {
+          "id": "p_olejrzepakowy",
+          "grams": 8
+        }
+      ]
+    },
+    {
+      "id": "r_cheeseburger",
+      "name": "Hamburger z serem (cheeseburger)",
+      "name_en": "Cheeseburger",
+      "category": "Dania",
+      "carbs_100g": 18.9,
+      "fiber_100g": 0.7,
+      "sugars_100g": 4.1,
+      "ig": 60,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 59.79,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "hamburger",
+        "hamburgera",
+        "burger",
+        "burger wołowy",
+        "cheeseburgera",
+        "beef burger"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 200.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 219,
+        "protein": 15.0,
+        "fat": 8.6,
+        "sat_fat": 3.8,
+        "salt": 0.88
+      },
+      "recipe": [
+        {
+          "id": "b_bulkahamburger",
+          "grams": 70
+        },
+        {
+          "id": "p_wolowinamielona",
+          "grams": 90
+        },
+        {
+          "id": "p_serzolty",
+          "grams": 20
+        },
+        {
+          "id": "w_ketchup",
+          "grams": 10
+        },
+        {
+          "id": "w_ogorkikonserwowe",
+          "grams": 10
+        }
+      ]
+    },
+    {
+      "id": "r_zapiekanka",
+      "name": "Zapiekanka z pieczarkami i serem",
+      "name_en": "Toasted baguette with mushrooms and cheese (zapiekanka)",
+      "category": "Dania",
+      "carbs_100g": 28.5,
+      "fiber_100g": 1.7,
+      "sugars_100g": 3.9,
+      "ig": 77,
+      "ig_source": "estimated",
+      "ig_basis": "dish",
+      "ig_exact": 76.52,
+      "default_portion": 1,
+      "barcode": null,
+      "synonyms": [
+        "zapiekanka",
+        "zapiekanki",
+        "zapiekankę",
+        "bagietka zapiekana",
+        "open baguette"
+      ],
+      "portions": [
+        {
+          "unit_key": "gram",
+          "qty": 100,
+          "grams": 100
+        },
+        {
+          "unit_key": "serving",
+          "qty": 1,
+          "grams": 260.0
+        }
+      ],
+      "nutrition": {
+        "kcal": 215,
+        "protein": 9.5,
+        "fat": 6.0,
+        "sat_fat": 3.6,
+        "salt": 1.17
+      },
+      "recipe": [
+        {
+          "id": "b_bagietka",
+          "grams": 120
+        },
+        {
+          "id": "w_pieczarki",
+          "grams": 70
+        },
+        {
+          "id": "p_serzolty",
+          "grams": 50
+        },
+        {
+          "id": "w_ketchup",
+          "grams": 20
         }
       ]
     }
